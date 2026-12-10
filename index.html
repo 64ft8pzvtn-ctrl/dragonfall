@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#11100e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Dragonfall">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="stylesheet" href="style.css"><title>Dragonfall · 龙陨大陆</title>
+</head><body><main id="game-shell"><canvas id="game" aria-label="Dragonfall game"></canvas>
+<div id="topbar"><div class="brand">DRAGONFALL <small>龙陨大陆</small></div><div class="bars"><div class="bar hp"><i id="hpbar"></i></div><span id="hptext">140 / 140</span><div class="bar mana"><i id="manabar"></i></div><span id="manatext">100 / 100</span></div><div class="stats"><span id="level">等级 1</span><span id="gold">0 金币</span></div></div>
+<div id="location"><b id="mapname">龙陨营地</b><small id="subtitle">远征者最后的安全壁垒</small></div>
+<div id="notice"></div>
+<div id="controls"><div id="stick-area"><div id="stick-base"><div id="stick-knob"></div></div></div><div class="actions"><button id="attack" aria-label="攻击">⚔</button><button data-skill="0">旋风斩</button><button data-skill="1">战吼</button><button data-skill="2">震地</button><button data-skill="3">狂暴</button></div></div>
+<div id="menu"><button id="mapbtn">地图</button><button id="questbtn">任务</button><button id="savebtn">保存</button></div>
+<div id="modal" class="visible"><section><div class="crest">✦</div><h1>DRAGONFALL</h1><p>龙陨大陆</p><div class="intro">黑龙的阴影正在吞噬王国。<br>你是最后一批远征者之一。</div><button id="start">进入世界</button><small>建议横屏游玩 · 进度自动保存在本机</small></section></div>
+<div id="toast"></div></main><script src="game.js"></script></body></html>

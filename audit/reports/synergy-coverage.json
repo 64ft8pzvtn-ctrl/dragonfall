@@ -1,0 +1,5396 @@
+{
+  "projectVersion": "2.19",
+  "generatedAt": "2026-12-18T09:48:25.696Z",
+  "skillCount": 210,
+  "skillsWithSynergyText": 107,
+  "lineCount": 331,
+  "recognizedDamageLines": 161,
+  "unparsedDamageLines": [
+    {
+      "classId": "paladin",
+      "skillId": "pt3r6c2",
+      "skillName": "Fist of the Heavens",
+      "line": "Holy Bolt: +15% Holy Bolt Damage per Level",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "line": "Blizzard: +8% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "line": "Frozen Orb: +8% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "line": "Ice Blast: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "line": "Frozen Orb: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r5c1",
+      "skillName": "Blizzard",
+      "line": "Ice Blast: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r5c1",
+      "skillName": "Blizzard",
+      "line": "Glacial Spike: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    }
+  ],
+  "nonDamageLines": [
+    {
+      "classId": "amazon",
+      "skillId": "pt1r1c1",
+      "skillName": "Jab",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r3c1",
+      "skillName": "Impale",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r5c1",
+      "skillName": "Fend",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r1c1",
+      "skillName": "Inner Sight",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r1c3",
+      "skillName": "Critical Strike",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r2c2",
+      "skillName": "Dodge",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r3c1",
+      "skillName": "Slow Missiles",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r3c2",
+      "skillName": "Avoid",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r4c3",
+      "skillName": "Penetrate",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r5c1",
+      "skillName": "Decoy",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r5c2",
+      "skillName": "Evade",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Decoy: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Penetrate: +40 Attack Rating per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Critical Strike",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Dodge",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Avoid",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Evade",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c3",
+      "skillName": "Pierce",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r1c2",
+      "skillName": "Magic Arrow",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r2c2",
+      "skillName": "Multiple Shot",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r4c1",
+      "skillName": "Ice Arrow",
+      "line": "Freezing Arrow: +5% Cold Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r4c2",
+      "skillName": "Guided Arrow",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r5c2",
+      "skillName": "Strafe",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r6c1",
+      "skillName": "Freezing Arrow",
+      "line": "Ice Arrow: +5% Freeze Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r1c2",
+      "skillName": "Tiger Strike",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r1c3",
+      "skillName": "Dragon Talon",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r2c3",
+      "skillName": "Dragon Claw",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r3c2",
+      "skillName": "Cobra Strike",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r4c3",
+      "skillName": "Dragon Tail",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r5c3",
+      "skillName": "Dragon Flight",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r1c2",
+      "skillName": "Claw Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r1c3",
+      "skillName": "Psychic Hammer",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r2c1",
+      "skillName": "Burst of Speed",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r3c2",
+      "skillName": "Weapon Block",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r3c3",
+      "skillName": "Cloak of Shadows",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r4c1",
+      "skillName": "Fade",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r4c2",
+      "skillName": "Shadow Warrior",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r5c3",
+      "skillName": "Mind Blast",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r6c1",
+      "skillName": "Venom",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r6c2",
+      "skillName": "Shadow Master",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r2c1",
+      "skillName": "Shock Web",
+      "line": "Fire Blast: +1 Missile per 3 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r2c3",
+      "skillName": "Blade Sentinel",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c1",
+      "skillName": "Charged Bolt Sentry",
+      "line": "Shock Web: +1 Bolt per 3 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c1",
+      "skillName": "Charged Bolt Sentry",
+      "line": "Lightning Sentry: +1 Shot per 4 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r4c3",
+      "skillName": "Blade Fury",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c2",
+      "skillName": "Wake of Inferno",
+      "line": "Wake of Fire: +0.5 Yards per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r6c1",
+      "skillName": "Death Sentry",
+      "line": "Fire Blast: +1 Shot per 3 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r6c3",
+      "skillName": "Blade Shield",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r1c1",
+      "skillName": "Howl",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r1c3",
+      "skillName": "Find Potion",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r2c1",
+      "skillName": "Taunt",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r2c2",
+      "skillName": "Shout",
+      "line": "Battle Orders: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r2c2",
+      "skillName": "Shout",
+      "line": "Battle Command: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r3c3",
+      "skillName": "Find Item",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r4c1",
+      "skillName": "Battle Cry",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r5c2",
+      "skillName": "Battle Orders",
+      "line": "Shout: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r5c2",
+      "skillName": "Battle Orders",
+      "line": "Battle Command: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r5c3",
+      "skillName": "Grim Ward",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c2",
+      "skillName": "Battle Command",
+      "line": "Shout: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c2",
+      "skillName": "Battle Command",
+      "line": "Battle Orders: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r1c1",
+      "skillName": "Sword Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r1c2",
+      "skillName": "Axe Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r1c3",
+      "skillName": "Mace Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r2c1",
+      "skillName": "Polearm Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r2c2",
+      "skillName": "Throwing Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r2c3",
+      "skillName": "Spear Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r3c1",
+      "skillName": "Increased Stamina",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r4c3",
+      "skillName": "Iron Skin",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r5c1",
+      "skillName": "Increased Speed",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r6c3",
+      "skillName": "Natural Resistance",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r1c2",
+      "skillName": "Bash",
+      "line": "Concentrate: +5% Attack Rating per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r2c1",
+      "skillName": "Leap",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r3c2",
+      "skillName": "Stun",
+      "line": "Concentrate: +5% Attack Rating per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r3c2",
+      "skillName": "Stun",
+      "line": "War Cry: +5% Duration per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r6c1",
+      "skillName": "Whirlwind",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r1c3",
+      "skillName": "Clay Golem",
+      "line": "Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r2c1",
+      "skillName": "Golem Mastery",
+      "line": "Clay Golem / Blood Golem / Iron Golem / Fire Golem: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r2c2",
+      "skillName": "Raise Skeletal Mage",
+      "line": "Skeleton Mastery: +7% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r2c3",
+      "skillName": "Blood Golem",
+      "line": "Clay Golem / Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r3c1",
+      "skillName": "Summon Resist",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r3c2",
+      "skillName": "Iron Golem",
+      "line": "Clay Golem / Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r4c2",
+      "skillName": "Fire Golem",
+      "line": "Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r1c2",
+      "skillName": "Bone Armor",
+      "line": "Bone Wall / Bone Prison: +15% Absorb per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r2c1",
+      "skillName": "Corpse Explosion",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r2c2",
+      "skillName": "Bone Wall",
+      "line": "Bone Armor / Bone Prison: +15% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r4c2",
+      "skillName": "Bone Prison",
+      "line": "Bone Armor / Bone Wall: +15% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r1c1",
+      "skillName": "Amplify Damage",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r1c2",
+      "skillName": "Dim Vision",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r1c3",
+      "skillName": "Weaken",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r2c1",
+      "skillName": "Iron Maiden",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r2c2",
+      "skillName": "Terror",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r3c1",
+      "skillName": "Confuse",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r3c2",
+      "skillName": "Life Tap",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r4c1",
+      "skillName": "Attract",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r5c1",
+      "skillName": "Decrepify",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r6c1",
+      "skillName": "Lower Resist",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r1c1",
+      "skillName": "Prayer",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r1c3",
+      "skillName": "Resist Fire",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r2c2",
+      "skillName": "Defiance",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r2c3",
+      "skillName": "Resist Cold",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r3c1",
+      "skillName": "Cleansing",
+      "line": "Prayer",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r3c3",
+      "skillName": "Resist Lightning",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r4c2",
+      "skillName": "Vigor",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r5c1",
+      "skillName": "Meditation",
+      "line": "Prayer",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r6c2",
+      "skillName": "Redemption",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r6c3",
+      "skillName": "Salvation",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r1c1",
+      "skillName": "Might",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r2c3",
+      "skillName": "Thorns",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r3c1",
+      "skillName": "Blessed Aim",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r4c1",
+      "skillName": "Concentration",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r6c1",
+      "skillName": "Fanaticism",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r6c3",
+      "skillName": "Conviction",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r1c3",
+      "skillName": "Smite",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r2c2",
+      "skillName": "Holy Bolt",
+      "line": "Prayer: +15% Life Healed per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r5c1",
+      "skillName": "Conversion",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r5c3",
+      "skillName": "Holy Shield",
+      "line": "Defiance: +15% Defense per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c1",
+      "skillName": "Armageddon",
+      "line": "Fissure: +2 Second per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c2",
+      "skillName": "Hurricane",
+      "line": "Cyclone Armor: +2 Second per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r1c1",
+      "skillName": "Werewolf",
+      "line": "Lycanthropy",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r1c2",
+      "skillName": "Lycanthropy",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r2c3",
+      "skillName": "Werebear",
+      "line": "Lycanthropy",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r3c1",
+      "skillName": "Feral Rage",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r3c3",
+      "skillName": "Maul",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r5c2",
+      "skillName": "Hunger",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r5c3",
+      "skillName": "Shockwave",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r6c1",
+      "skillName": "Fury",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r1c2",
+      "skillName": "Raven",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r1c3",
+      "skillName": "Poison Creeper",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r2c1",
+      "skillName": "Oak Sage",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r2c2",
+      "skillName": "Summon Spirit Wolf",
+      "line": "Summon Dire Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r2c2",
+      "skillName": "Summon Spirit Wolf",
+      "line": "Summon Grizzly",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r3c3",
+      "skillName": "Carrion Vine",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r4c1",
+      "skillName": "Heart of Wolverine",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r4c2",
+      "skillName": "Summon Dire Wolf",
+      "line": "Summon Spirit Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r4c2",
+      "skillName": "Summon Dire Wolf",
+      "line": "Summon Grizzly",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r5c3",
+      "skillName": "Solar Creeper",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r6c1",
+      "skillName": "Spirit of Barbs",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r6c2",
+      "skillName": "Summon Grizzly",
+      "line": "Summon Spirit Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r6c2",
+      "skillName": "Summon Grizzly",
+      "line": "Summon Dire Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Ice Blast: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Glacial Spike: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Blizzard: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Frozen Orb: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c3",
+      "skillName": "Frozen Armor",
+      "line": "Frozen Armor: +10 Seconds and +5% Freeze Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c3",
+      "skillName": "Frozen Armor",
+      "line": "Shiver Armor: +10 Seconds and +5% Freeze Length",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c3",
+      "skillName": "Frozen Armor",
+      "line": "Chilling Armor: +10 Seconds and +5% Freeze Length",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "line": "Glacial Spike: +10% Freeze Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "line": "Blizzard: +3% Freeze Length",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r6c2",
+      "skillName": "Cold Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r2c1",
+      "skillName": "Static Field",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r2c3",
+      "skillName": "Telekinesis",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c1",
+      "skillName": "Nova",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c2",
+      "skillName": "Lightning",
+      "line": "Nova: +8%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c2",
+      "skillName": "Lightning",
+      "line": "Chain Lightning: +8%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c2",
+      "skillName": "Chain Lightning",
+      "line": "Nova: +4%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c2",
+      "skillName": "Chain Lightning",
+      "line": "Lightning: +4%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c3",
+      "skillName": "Teleport",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r5c1",
+      "skillName": "Thunderstorm",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r5c3",
+      "skillName": "Energy Shield",
+      "line": "Telekinesis",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r6c2",
+      "skillName": "Lightning Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r1c3",
+      "skillName": "Warmth",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r5c2",
+      "skillName": "Meteor",
+      "line": "Fire Ball: +5%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r6c2",
+      "skillName": "Fire Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    }
+  ],
+  "byClass": {
+    "amazon": {
+      "lines": 53,
+      "recognizedDamageLines": 29,
+      "unparsedDamageLines": 0,
+      "nonDamageLines": 24
+    },
+    "assassin": {
+      "lines": 52,
+      "recognizedDamageLines": 28,
+      "unparsedDamageLines": 0,
+      "nonDamageLines": 24
+    },
+    "barbarian": {
+      "lines": 43,
+      "recognizedDamageLines": 16,
+      "unparsedDamageLines": 0,
+      "nonDamageLines": 27
+    },
+    "necromancer": {
+      "lines": 31,
+      "recognizedDamageLines": 10,
+      "unparsedDamageLines": 0,
+      "nonDamageLines": 21
+    },
+    "paladin": {
+      "lines": 42,
+      "recognizedDamageLines": 21,
+      "unparsedDamageLines": 1,
+      "nonDamageLines": 20
+    },
+    "druid": {
+      "lines": 52,
+      "recognizedDamageLines": 29,
+      "unparsedDamageLines": 0,
+      "nonDamageLines": 23
+    },
+    "sorceress": {
+      "lines": 58,
+      "recognizedDamageLines": 28,
+      "unparsedDamageLines": 6,
+      "nonDamageLines": 24
+    }
+  },
+  "lines": [
+    {
+      "classId": "amazon",
+      "skillId": "pt1r1c1",
+      "skillName": "Jab",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r2c2",
+      "skillName": "Power Strike",
+      "line": "Lightning Bolt: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Bolt"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r2c2",
+      "skillName": "Power Strike",
+      "line": "Charged Strike: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Strike"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r2c2",
+      "skillName": "Power Strike",
+      "line": "Lightning Strike: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Strike"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r2c2",
+      "skillName": "Power Strike",
+      "line": "Lightning Fury: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Fury"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r2c3",
+      "skillName": "Poison Javelin",
+      "line": "Plague Javelin: +12% Poison Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Plague Javelin"
+      ],
+      "parsedPercent": 12,
+      "damageType": "poison"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r3c1",
+      "skillName": "Impale",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r3c3",
+      "skillName": "Lightning Bolt",
+      "line": "Power Strike: +3% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Power Strike"
+      ],
+      "parsedPercent": 3,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r3c3",
+      "skillName": "Lightning Bolt",
+      "line": "Charged Strike: +3% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Strike"
+      ],
+      "parsedPercent": 3,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r3c3",
+      "skillName": "Lightning Bolt",
+      "line": "Lightning Strike: +3% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Strike"
+      ],
+      "parsedPercent": 3,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r3c3",
+      "skillName": "Lightning Bolt",
+      "line": "Lightning Fury: +3% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Fury"
+      ],
+      "parsedPercent": 3,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r4c2",
+      "skillName": "Charged Strike",
+      "line": "Power Strike: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Power Strike"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r4c2",
+      "skillName": "Charged Strike",
+      "line": "Lightning Bolt: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Bolt"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r4c2",
+      "skillName": "Charged Strike",
+      "line": "Lightning Strike: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Strike"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r4c2",
+      "skillName": "Charged Strike",
+      "line": "Lightning Fury: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Fury"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r4c3",
+      "skillName": "Plague Javelin",
+      "line": "Poison Javelin: +10% Poison Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Poison Javelin"
+      ],
+      "parsedPercent": 10,
+      "damageType": "poison"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r5c1",
+      "skillName": "Fend",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c2",
+      "skillName": "Lightning Strike",
+      "line": "Power Strike: +8% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Power Strike"
+      ],
+      "parsedPercent": 8,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c2",
+      "skillName": "Lightning Strike",
+      "line": "Lightning Bolt: +8% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Bolt"
+      ],
+      "parsedPercent": 8,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c2",
+      "skillName": "Lightning Strike",
+      "line": "Charged Strike: +8% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Strike"
+      ],
+      "parsedPercent": 8,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c2",
+      "skillName": "Lightning Strike",
+      "line": "Lightning Fury: +8% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Fury"
+      ],
+      "parsedPercent": 8,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c3",
+      "skillName": "Lightning Fury",
+      "line": "Power Strike: +1% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Power Strike"
+      ],
+      "parsedPercent": 1,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c3",
+      "skillName": "Lightning Fury",
+      "line": "Lightning Bolt: +1% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Bolt"
+      ],
+      "parsedPercent": 1,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c3",
+      "skillName": "Lightning Fury",
+      "line": "Charged Strike: +1% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Strike"
+      ],
+      "parsedPercent": 1,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c3",
+      "skillName": "Lightning Fury",
+      "line": "Lightning Strike: +1% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Strike"
+      ],
+      "parsedPercent": 1,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r1c1",
+      "skillName": "Inner Sight",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r1c3",
+      "skillName": "Critical Strike",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r2c2",
+      "skillName": "Dodge",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r3c1",
+      "skillName": "Slow Missiles",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r3c2",
+      "skillName": "Avoid",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r4c3",
+      "skillName": "Penetrate",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r5c1",
+      "skillName": "Decoy",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r5c2",
+      "skillName": "Evade",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Decoy: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Penetrate: +40 Attack Rating per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Critical Strike",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Dodge",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Avoid",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c1",
+      "skillName": "Valkyrie",
+      "line": "Evade",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt2r6c3",
+      "skillName": "Pierce",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r1c2",
+      "skillName": "Magic Arrow",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r1c3",
+      "skillName": "Fire Arrow",
+      "line": "Exploding Arrow: +12% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Exploding Arrow"
+      ],
+      "parsedPercent": 12,
+      "damageType": "fire"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r2c1",
+      "skillName": "Cold Arrow",
+      "line": "Ice Arrow: +12% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Ice Arrow"
+      ],
+      "parsedPercent": 12,
+      "damageType": "cold"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r2c2",
+      "skillName": "Multiple Shot",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r3c3",
+      "skillName": "Exploding Arrow",
+      "line": "Fire Arrow: +12% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Arrow"
+      ],
+      "parsedPercent": 12,
+      "damageType": "fire"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r4c1",
+      "skillName": "Ice Arrow",
+      "line": "Cold Arrow: +8% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Cold Arrow"
+      ],
+      "parsedPercent": 8,
+      "damageType": "cold"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r4c1",
+      "skillName": "Ice Arrow",
+      "line": "Freezing Arrow: +5% Cold Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r4c2",
+      "skillName": "Guided Arrow",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r5c2",
+      "skillName": "Strafe",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r5c3",
+      "skillName": "Immolation Arrow",
+      "line": "Fire Arrow: +5% Average Fire Damage per Second per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Arrow"
+      ],
+      "parsedPercent": 5,
+      "damageType": "fire"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r5c3",
+      "skillName": "Immolation Arrow",
+      "line": "Exploding Arrow: +10% Average Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Exploding Arrow"
+      ],
+      "parsedPercent": 10,
+      "damageType": "fire"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r6c1",
+      "skillName": "Freezing Arrow",
+      "line": "Cold Arrow: +12% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Cold Arrow"
+      ],
+      "parsedPercent": 12,
+      "damageType": "cold"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r6c1",
+      "skillName": "Freezing Arrow",
+      "line": "Ice Arrow: +5% Freeze Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r1c2",
+      "skillName": "Tiger Strike",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r1c3",
+      "skillName": "Dragon Talon",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r2c1",
+      "skillName": "Fists of Fire",
+      "line": "Phoenix Strike: +12% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Phoenix Strike"
+      ],
+      "parsedPercent": 12,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r2c3",
+      "skillName": "Dragon Claw",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r3c2",
+      "skillName": "Cobra Strike",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r4c1",
+      "skillName": "Claws of Thunder",
+      "line": "Phoenix Strike: +8% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Phoenix Strike"
+      ],
+      "parsedPercent": 8,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r4c3",
+      "skillName": "Dragon Tail",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r5c1",
+      "skillName": "Blades of Ice",
+      "line": "Phoenix Strike: +8% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Phoenix Strike"
+      ],
+      "parsedPercent": 8,
+      "damageType": "cold"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r5c3",
+      "skillName": "Dragon Flight",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r6c2",
+      "skillName": "Phoenix Strike",
+      "line": "Fists of Fire: +10% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fists of Fire"
+      ],
+      "parsedPercent": 10,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r6c2",
+      "skillName": "Phoenix Strike",
+      "line": "Fists of Fire: +6% Average Fire Damage per Second per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fists of Fire"
+      ],
+      "parsedPercent": 6,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r6c2",
+      "skillName": "Phoenix Strike",
+      "line": "Claws of Thunder: +13% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Claws of Thunder"
+      ],
+      "parsedPercent": 13,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r6c2",
+      "skillName": "Phoenix Strike",
+      "line": "Blades of Ice: +10% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Blades of Ice"
+      ],
+      "parsedPercent": 10,
+      "damageType": "cold"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r1c2",
+      "skillName": "Claw Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r1c3",
+      "skillName": "Psychic Hammer",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r2c1",
+      "skillName": "Burst of Speed",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r3c2",
+      "skillName": "Weapon Block",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r3c3",
+      "skillName": "Cloak of Shadows",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r4c1",
+      "skillName": "Fade",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r4c2",
+      "skillName": "Shadow Warrior",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r5c3",
+      "skillName": "Mind Blast",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r6c1",
+      "skillName": "Venom",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r6c2",
+      "skillName": "Shadow Master",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Blast",
+      "line": "Shock Web: +9% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Shock Web"
+      ],
+      "parsedPercent": 9,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Blast",
+      "line": "Charged Bolt Sentry: +9% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Bolt Sentry"
+      ],
+      "parsedPercent": 9,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Blast",
+      "line": "Wake of Fire: +9% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Wake of Fire"
+      ],
+      "parsedPercent": 9,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Blast",
+      "line": "Lightning Sentry: +9% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Sentry"
+      ],
+      "parsedPercent": 9,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Blast",
+      "line": "Wake of Inferno: +9% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Wake of Inferno"
+      ],
+      "parsedPercent": 9,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Blast",
+      "line": "Death Sentry: +9% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Death Sentry"
+      ],
+      "parsedPercent": 9,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r2c1",
+      "skillName": "Shock Web",
+      "line": "Fire Blast: +1 Missile per 3 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r2c1",
+      "skillName": "Shock Web",
+      "line": "Charged Bolt Sentry: +11% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Bolt Sentry"
+      ],
+      "parsedPercent": 11,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r2c1",
+      "skillName": "Shock Web",
+      "line": "Lightning Sentry: +11% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Sentry"
+      ],
+      "parsedPercent": 11,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r2c1",
+      "skillName": "Shock Web",
+      "line": "Death Sentry: +11% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Death Sentry"
+      ],
+      "parsedPercent": 11,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r2c3",
+      "skillName": "Blade Sentinel",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c1",
+      "skillName": "Charged Bolt Sentry",
+      "line": "Shock Web: +1 Bolt per 3 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c1",
+      "skillName": "Charged Bolt Sentry",
+      "line": "Lightning Sentry: +1 Shot per 4 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c1",
+      "skillName": "Charged Bolt Sentry",
+      "line": "Fire Blast: +6% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Blast"
+      ],
+      "parsedPercent": 6,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c1",
+      "skillName": "Charged Bolt Sentry",
+      "line": "Lightning Sentry: +6% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Sentry"
+      ],
+      "parsedPercent": 6,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c1",
+      "skillName": "Charged Bolt Sentry",
+      "line": "Death Sentry: +6% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Death Sentry"
+      ],
+      "parsedPercent": 6,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c2",
+      "skillName": "Wake of Fire",
+      "line": "Fire Blast: +8% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Blast"
+      ],
+      "parsedPercent": 8,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r3c2",
+      "skillName": "Wake of Fire",
+      "line": "Wake of Inferno: +8% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Wake of Inferno"
+      ],
+      "parsedPercent": 8,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r4c3",
+      "skillName": "Blade Fury",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c1",
+      "skillName": "Lightning Sentry",
+      "line": "Shock Web: +12% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Shock Web"
+      ],
+      "parsedPercent": 12,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c1",
+      "skillName": "Lightning Sentry",
+      "line": "Charged Bolt Sentry: +12% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Bolt Sentry"
+      ],
+      "parsedPercent": 12,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c1",
+      "skillName": "Lightning Sentry",
+      "line": "Death Sentry: +12% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Death Sentry"
+      ],
+      "parsedPercent": 12,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c2",
+      "skillName": "Wake of Inferno",
+      "line": "Wake of Fire: +0.5 Yards per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c2",
+      "skillName": "Wake of Inferno",
+      "line": "Fire Blast: +10% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Blast"
+      ],
+      "parsedPercent": 10,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c2",
+      "skillName": "Wake of Inferno",
+      "line": "Wake of Fire: +7% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Wake of Fire"
+      ],
+      "parsedPercent": 7,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r5c2",
+      "skillName": "Wake of Inferno",
+      "line": "Death Sentry: +10% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Death Sentry"
+      ],
+      "parsedPercent": 10,
+      "damageType": "fire"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r6c1",
+      "skillName": "Death Sentry",
+      "line": "Fire Blast: +1 Shot per 3 Levels",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r6c1",
+      "skillName": "Death Sentry",
+      "line": "Lightning Sentry: +12% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning Sentry"
+      ],
+      "parsedPercent": 12,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r6c3",
+      "skillName": "Blade Shield",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r1c1",
+      "skillName": "Howl",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r1c3",
+      "skillName": "Find Potion",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r2c1",
+      "skillName": "Taunt",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r2c2",
+      "skillName": "Shout",
+      "line": "Battle Orders: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r2c2",
+      "skillName": "Shout",
+      "line": "Battle Command: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r3c3",
+      "skillName": "Find Item",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r4c1",
+      "skillName": "Battle Cry",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r5c2",
+      "skillName": "Battle Orders",
+      "line": "Shout: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r5c2",
+      "skillName": "Battle Orders",
+      "line": "Battle Command: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r5c3",
+      "skillName": "Grim Ward",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c1",
+      "skillName": "War Cry",
+      "line": "Howl: +6% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Howl"
+      ],
+      "parsedPercent": 6,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c1",
+      "skillName": "War Cry",
+      "line": "Taunt: +6% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Taunt"
+      ],
+      "parsedPercent": 6,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c1",
+      "skillName": "War Cry",
+      "line": "Battle Cry: +6% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Battle Cry"
+      ],
+      "parsedPercent": 6,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c2",
+      "skillName": "Battle Command",
+      "line": "Shout: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c2",
+      "skillName": "Battle Command",
+      "line": "Battle Orders: +5 Seconds per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r1c1",
+      "skillName": "Sword Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r1c2",
+      "skillName": "Axe Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r1c3",
+      "skillName": "Mace Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r2c1",
+      "skillName": "Polearm Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r2c2",
+      "skillName": "Throwing Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r2c3",
+      "skillName": "Spear Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r3c1",
+      "skillName": "Increased Stamina",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r4c3",
+      "skillName": "Iron Skin",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r5c1",
+      "skillName": "Increased Speed",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt2r6c3",
+      "skillName": "Natural Resistance",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r1c2",
+      "skillName": "Bash",
+      "line": "Stun: +5% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Stun"
+      ],
+      "parsedPercent": 5,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r1c2",
+      "skillName": "Bash",
+      "line": "Concentrate: +5% Attack Rating per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r2c1",
+      "skillName": "Leap",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r2c3",
+      "skillName": "Double Swing",
+      "line": "Bash: +10% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Bash"
+      ],
+      "parsedPercent": 10,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r3c2",
+      "skillName": "Stun",
+      "line": "Bash: +8% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Bash"
+      ],
+      "parsedPercent": 8,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r3c2",
+      "skillName": "Stun",
+      "line": "Concentrate: +5% Attack Rating per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r3c2",
+      "skillName": "Stun",
+      "line": "War Cry: +5% Duration per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r3c3",
+      "skillName": "Double Throw",
+      "line": "Double Swing: +8% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Double Swing"
+      ],
+      "parsedPercent": 8,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r4c1",
+      "skillName": "Leap Attack",
+      "line": "Leap: +10% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Leap"
+      ],
+      "parsedPercent": 10,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r4c2",
+      "skillName": "Concentrate",
+      "line": "Bash: +5% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Bash"
+      ],
+      "parsedPercent": 5,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r4c2",
+      "skillName": "Concentrate",
+      "line": "Battle Orders: +10% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Battle Orders"
+      ],
+      "parsedPercent": 10,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r4c2",
+      "skillName": "Concentrate",
+      "line": "Berserk: +1% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Berserk"
+      ],
+      "parsedPercent": 1,
+      "damageType": "magic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r5c3",
+      "skillName": "Frenzy",
+      "line": "Double Swing: +8% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Double Swing"
+      ],
+      "parsedPercent": 8,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r5c3",
+      "skillName": "Frenzy",
+      "line": "Taunt: +8% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Taunt"
+      ],
+      "parsedPercent": 8,
+      "damageType": "generic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r5c3",
+      "skillName": "Frenzy",
+      "line": "Berserk: +1% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Berserk"
+      ],
+      "parsedPercent": 1,
+      "damageType": "magic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r6c1",
+      "skillName": "Whirlwind",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r6c2",
+      "skillName": "Berserk",
+      "line": "Howl: +10% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Howl"
+      ],
+      "parsedPercent": 10,
+      "damageType": "magic"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt3r6c2",
+      "skillName": "Berserk",
+      "line": "Shout: +10% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Shout"
+      ],
+      "parsedPercent": 10,
+      "damageType": "magic"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r1c1",
+      "skillName": "Skeleton Mastery",
+      "line": "Raise Skeleton: +7% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Raise Skeleton"
+      ],
+      "parsedPercent": 7,
+      "damageType": "generic"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r1c2",
+      "skillName": "Raise Skeleton",
+      "line": "Skeleton Mastery: +7% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Skeleton Mastery"
+      ],
+      "parsedPercent": 7,
+      "damageType": "generic"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r1c3",
+      "skillName": "Clay Golem",
+      "line": "Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r2c1",
+      "skillName": "Golem Mastery",
+      "line": "Clay Golem / Blood Golem / Iron Golem / Fire Golem: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r2c2",
+      "skillName": "Raise Skeletal Mage",
+      "line": "Skeleton Mastery: +7% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r2c3",
+      "skillName": "Blood Golem",
+      "line": "Clay Golem / Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r3c1",
+      "skillName": "Summon Resist",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r3c2",
+      "skillName": "Iron Golem",
+      "line": "Clay Golem / Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r4c2",
+      "skillName": "Fire Golem",
+      "line": "Golem Mastery: +20% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt1r6c2",
+      "skillName": "Revive",
+      "line": "Skeleton Mastery: +7% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Skeleton Mastery"
+      ],
+      "parsedPercent": 7,
+      "damageType": "generic"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r1c1",
+      "skillName": "Teeth",
+      "line": "Bone Wall / Bone Prison: +15% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Bone Wall",
+        "Bone Prison"
+      ],
+      "parsedPercent": 15,
+      "damageType": "generic"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r1c2",
+      "skillName": "Bone Armor",
+      "line": "Bone Wall / Bone Prison: +15% Absorb per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r1c3",
+      "skillName": "Poison Dagger",
+      "line": "Poison Explosion / Poison Nova: +20% Poison Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Poison Explosion",
+        "Poison Nova"
+      ],
+      "parsedPercent": 20,
+      "damageType": "poison"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r2c1",
+      "skillName": "Corpse Explosion",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r2c2",
+      "skillName": "Bone Wall",
+      "line": "Bone Armor / Bone Prison: +15% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r2c3",
+      "skillName": "Poison Explosion",
+      "line": "Poison Dagger / Poison Nova: +15% Poison Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Poison Dagger",
+        "Poison Nova"
+      ],
+      "parsedPercent": 15,
+      "damageType": "poison"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r3c2",
+      "skillName": "Bone Spear",
+      "line": "Teeth / Bone Wall / Bone Prison: +7% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Teeth",
+        "Bone Wall",
+        "Bone Prison"
+      ],
+      "parsedPercent": 7,
+      "damageType": "generic"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r4c2",
+      "skillName": "Bone Prison",
+      "line": "Bone Armor / Bone Wall: +15% Life per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r5c2",
+      "skillName": "Poison Nova",
+      "line": "Poison Dagger: +20% Poison Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Poison Dagger"
+      ],
+      "parsedPercent": 20,
+      "damageType": "poison"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r5c2",
+      "skillName": "Poison Nova",
+      "line": "Poison Explosion: +15% Poison Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Poison Explosion"
+      ],
+      "parsedPercent": 15,
+      "damageType": "poison"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r6c2",
+      "skillName": "Bone Spirit",
+      "line": "Teeth / Bone Spear: +6% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Teeth",
+        "Bone Spear"
+      ],
+      "parsedPercent": 6,
+      "damageType": "generic"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r1c1",
+      "skillName": "Amplify Damage",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r1c2",
+      "skillName": "Dim Vision",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r1c3",
+      "skillName": "Weaken",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r2c1",
+      "skillName": "Iron Maiden",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r2c2",
+      "skillName": "Terror",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r3c1",
+      "skillName": "Confuse",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r3c2",
+      "skillName": "Life Tap",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r4c1",
+      "skillName": "Attract",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r5c1",
+      "skillName": "Decrepify",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt3r6c1",
+      "skillName": "Lower Resist",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r1c1",
+      "skillName": "Prayer",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r1c3",
+      "skillName": "Resist Fire",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r2c2",
+      "skillName": "Defiance",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r2c3",
+      "skillName": "Resist Cold",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r3c1",
+      "skillName": "Cleansing",
+      "line": "Prayer",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r3c3",
+      "skillName": "Resist Lightning",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r4c2",
+      "skillName": "Vigor",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r5c1",
+      "skillName": "Meditation",
+      "line": "Prayer",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r6c2",
+      "skillName": "Redemption",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt1r6c3",
+      "skillName": "Salvation",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r1c1",
+      "skillName": "Might",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r2c2",
+      "skillName": "Holy Fire",
+      "line": "Resist Fire: +18% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Resist Fire"
+      ],
+      "parsedPercent": 18,
+      "damageType": "fire"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r2c2",
+      "skillName": "Holy Fire",
+      "line": "Salvation: +6% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Salvation"
+      ],
+      "parsedPercent": 6,
+      "damageType": "fire"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r2c3",
+      "skillName": "Thorns",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r3c1",
+      "skillName": "Blessed Aim",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r4c1",
+      "skillName": "Concentration",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r4c2",
+      "skillName": "Holy Freeze",
+      "line": "Resist Cold: +15% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Resist Cold"
+      ],
+      "parsedPercent": 15,
+      "damageType": "cold"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r4c2",
+      "skillName": "Holy Freeze",
+      "line": "Salvation: +7% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Salvation"
+      ],
+      "parsedPercent": 7,
+      "damageType": "cold"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r5c2",
+      "skillName": "Holy Shock",
+      "line": "Resist Lightning: +12% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Resist Lightning"
+      ],
+      "parsedPercent": 12,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r5c2",
+      "skillName": "Holy Shock",
+      "line": "Salvation: +4% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Salvation"
+      ],
+      "parsedPercent": 4,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r5c3",
+      "skillName": "Sanctuary",
+      "line": "Cleansing: +7% Magic Damage per Level to knockback effect only",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Cleansing"
+      ],
+      "parsedPercent": 7,
+      "damageType": "magic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r6c1",
+      "skillName": "Fanaticism",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r6c3",
+      "skillName": "Conviction",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r1c1",
+      "skillName": "Sacrifice",
+      "line": "Redemption: +15% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Redemption"
+      ],
+      "parsedPercent": 15,
+      "damageType": "generic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r1c1",
+      "skillName": "Sacrifice",
+      "line": "Fanaticism: +5% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fanaticism"
+      ],
+      "parsedPercent": 5,
+      "damageType": "generic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r1c3",
+      "skillName": "Smite",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r2c2",
+      "skillName": "Holy Bolt",
+      "line": "Blessed Hammer: +50% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Blessed Hammer"
+      ],
+      "parsedPercent": 50,
+      "damageType": "magic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r2c2",
+      "skillName": "Holy Bolt",
+      "line": "Fist of the Heavens: +50% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fist of the Heavens"
+      ],
+      "parsedPercent": 50,
+      "damageType": "magic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r2c2",
+      "skillName": "Holy Bolt",
+      "line": "Prayer: +15% Life Healed per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r3c1",
+      "skillName": "Zeal",
+      "line": "Sacrifice: +12% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Sacrifice"
+      ],
+      "parsedPercent": 12,
+      "damageType": "generic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r3c3",
+      "skillName": "Charge",
+      "line": "Vigor: +20% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Vigor"
+      ],
+      "parsedPercent": 20,
+      "damageType": "generic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r3c3",
+      "skillName": "Charge",
+      "line": "Might: +20% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Might"
+      ],
+      "parsedPercent": 20,
+      "damageType": "generic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r4c1",
+      "skillName": "Vengeance",
+      "line": "Resist Fire: +10% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Resist Fire"
+      ],
+      "parsedPercent": 10,
+      "damageType": "fire"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r4c1",
+      "skillName": "Vengeance",
+      "line": "Resist Cold: +10% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Resist Cold"
+      ],
+      "parsedPercent": 10,
+      "damageType": "cold"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r4c1",
+      "skillName": "Vengeance",
+      "line": "Resist Lightning: +10% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Resist Lightning"
+      ],
+      "parsedPercent": 10,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r4c1",
+      "skillName": "Vengeance",
+      "line": "Salvation: +2% Elemental Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Salvation"
+      ],
+      "parsedPercent": 2,
+      "damageType": "elemental"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r4c2",
+      "skillName": "Blessed Hammer",
+      "line": "Blessed Aim: +14% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Blessed Aim"
+      ],
+      "parsedPercent": 14,
+      "damageType": "magic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r4c2",
+      "skillName": "Blessed Hammer",
+      "line": "Vigor: +14% Magic Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Vigor"
+      ],
+      "parsedPercent": 14,
+      "damageType": "magic"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r5c1",
+      "skillName": "Conversion",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r5c3",
+      "skillName": "Holy Shield",
+      "line": "Defiance: +15% Defense per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r6c2",
+      "skillName": "Fist of the Heavens",
+      "line": "Holy Bolt: +15% Holy Bolt Damage per Level",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r6c2",
+      "skillName": "Fist of the Heavens",
+      "line": "Holy Shock: +7% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Holy Shock"
+      ],
+      "parsedPercent": 7,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r1c1",
+      "skillName": "Firestorm",
+      "line": "Molten Boulder: +23% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Molten Boulder"
+      ],
+      "parsedPercent": 23,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r1c1",
+      "skillName": "Firestorm",
+      "line": "Fissure: +23% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fissure"
+      ],
+      "parsedPercent": 23,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r2c1",
+      "skillName": "Molten Boulder",
+      "line": "Volcano: +10% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Volcano"
+      ],
+      "parsedPercent": 10,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r2c1",
+      "skillName": "Molten Boulder",
+      "line": "Firestorm: +8% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Firestorm"
+      ],
+      "parsedPercent": 8,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r2c3",
+      "skillName": "Arctic Blast",
+      "line": "Hurricane: +15% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Hurricane"
+      ],
+      "parsedPercent": 15,
+      "damageType": "cold"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r2c3",
+      "skillName": "Arctic Blast",
+      "line": "Cyclone Armor: +15% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Cyclone Armor"
+      ],
+      "parsedPercent": 15,
+      "damageType": "cold"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r3c1",
+      "skillName": "Fissure",
+      "line": "Firestorm: +12% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Firestorm"
+      ],
+      "parsedPercent": 12,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r3c1",
+      "skillName": "Fissure",
+      "line": "Volcano: +12% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Volcano"
+      ],
+      "parsedPercent": 12,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r3c3",
+      "skillName": "Cyclone Armor",
+      "line": "Twister: +7% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Twister"
+      ],
+      "parsedPercent": 7,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r3c3",
+      "skillName": "Cyclone Armor",
+      "line": "Tornado: +7% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Tornado"
+      ],
+      "parsedPercent": 7,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r3c3",
+      "skillName": "Cyclone Armor",
+      "line": "Hurricane: +7% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Hurricane"
+      ],
+      "parsedPercent": 7,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r4c2",
+      "skillName": "Twister",
+      "line": "Tornado: +10% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Tornado"
+      ],
+      "parsedPercent": 10,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r4c2",
+      "skillName": "Twister",
+      "line": "Hurricane: +10% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Hurricane"
+      ],
+      "parsedPercent": 10,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r5c1",
+      "skillName": "Volcano",
+      "line": "Molten Boulder: +12% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Molten Boulder"
+      ],
+      "parsedPercent": 12,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r5c1",
+      "skillName": "Volcano",
+      "line": "Fissure: +12% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fissure"
+      ],
+      "parsedPercent": 12,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r5c1",
+      "skillName": "Volcano",
+      "line": "Armageddon: +12% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Armageddon"
+      ],
+      "parsedPercent": 12,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r5c2",
+      "skillName": "Tornado",
+      "line": "Cyclone Armor: +9% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Cyclone Armor"
+      ],
+      "parsedPercent": 9,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r5c2",
+      "skillName": "Tornado",
+      "line": "Twister: +9% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Twister"
+      ],
+      "parsedPercent": 9,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r5c2",
+      "skillName": "Tornado",
+      "line": "Hurricane: +9% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Hurricane"
+      ],
+      "parsedPercent": 9,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c1",
+      "skillName": "Armageddon",
+      "line": "Fissure: +2 Second per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c1",
+      "skillName": "Armageddon",
+      "line": "Firestorm: +14% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Firestorm"
+      ],
+      "parsedPercent": 14,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c1",
+      "skillName": "Armageddon",
+      "line": "Molten Boulder: +14% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Molten Boulder"
+      ],
+      "parsedPercent": 14,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c1",
+      "skillName": "Armageddon",
+      "line": "Volcano: +14% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Volcano"
+      ],
+      "parsedPercent": 14,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c2",
+      "skillName": "Hurricane",
+      "line": "Cyclone Armor: +2 Second per Level",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c2",
+      "skillName": "Hurricane",
+      "line": "Twister: +9% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Twister"
+      ],
+      "parsedPercent": 9,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r6c2",
+      "skillName": "Hurricane",
+      "line": "Tornado: +9% Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Tornado"
+      ],
+      "parsedPercent": 9,
+      "damageType": "generic"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r1c1",
+      "skillName": "Werewolf",
+      "line": "Lycanthropy",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r1c2",
+      "skillName": "Lycanthropy",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r2c3",
+      "skillName": "Werebear",
+      "line": "Lycanthropy",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r3c1",
+      "skillName": "Feral Rage",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r3c3",
+      "skillName": "Maul",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r4c1",
+      "skillName": "Rabies",
+      "line": "Poison Creeper: +18% Poison Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Poison Creeper"
+      ],
+      "parsedPercent": 18,
+      "damageType": "poison"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r4c2",
+      "skillName": "Fire Claws",
+      "line": "Firestorm: +22% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Firestorm"
+      ],
+      "parsedPercent": 22,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r4c2",
+      "skillName": "Fire Claws",
+      "line": "Molten Boulder: +22% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Molten Boulder"
+      ],
+      "parsedPercent": 22,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r4c2",
+      "skillName": "Fire Claws",
+      "line": "Fissure: +22% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fissure"
+      ],
+      "parsedPercent": 22,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r4c2",
+      "skillName": "Fire Claws",
+      "line": "Volcano: +22% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Volcano"
+      ],
+      "parsedPercent": 22,
+      "damageType": "fire"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r5c2",
+      "skillName": "Hunger",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r5c3",
+      "skillName": "Shockwave",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r6c1",
+      "skillName": "Fury",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r1c2",
+      "skillName": "Raven",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r1c3",
+      "skillName": "Poison Creeper",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r2c1",
+      "skillName": "Oak Sage",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r2c2",
+      "skillName": "Summon Spirit Wolf",
+      "line": "Summon Dire Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r2c2",
+      "skillName": "Summon Spirit Wolf",
+      "line": "Summon Grizzly",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r3c3",
+      "skillName": "Carrion Vine",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r4c1",
+      "skillName": "Heart of Wolverine",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r4c2",
+      "skillName": "Summon Dire Wolf",
+      "line": "Summon Spirit Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r4c2",
+      "skillName": "Summon Dire Wolf",
+      "line": "Summon Grizzly",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r5c3",
+      "skillName": "Solar Creeper",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r6c1",
+      "skillName": "Spirit of Barbs",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r6c2",
+      "skillName": "Summon Grizzly",
+      "line": "Summon Spirit Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt3r6c2",
+      "skillName": "Summon Grizzly",
+      "line": "Summon Dire Wolf",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Frost Nova: +15% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Frost Nova"
+      ],
+      "parsedPercent": 15,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Ice Blast: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Glacial Spike: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Blizzard: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "line": "Frozen Orb: +15%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c3",
+      "skillName": "Frozen Armor",
+      "line": "Frozen Armor: +10 Seconds and +5% Freeze Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c3",
+      "skillName": "Frozen Armor",
+      "line": "Shiver Armor: +10 Seconds and +5% Freeze Length",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c3",
+      "skillName": "Frozen Armor",
+      "line": "Chilling Armor: +10 Seconds and +5% Freeze Length",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c1",
+      "skillName": "Frost Nova",
+      "line": "Blizzard: +10% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Blizzard"
+      ],
+      "parsedPercent": 10,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c1",
+      "skillName": "Frost Nova",
+      "line": "Frozen Orb: +10% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Frozen Orb"
+      ],
+      "parsedPercent": 10,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "line": "Ice Bolt: +8% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Ice Bolt"
+      ],
+      "parsedPercent": 8,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "line": "Glacial Spike: +10% Freeze Length per Level",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "line": "Blizzard: +8% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "line": "Frozen Orb: +8% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r3c3",
+      "skillName": "Shiver Armor",
+      "line": "Frozen Armor: +10 Seconds and +9% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Frozen Armor"
+      ],
+      "parsedPercent": 9,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r3c3",
+      "skillName": "Shiver Armor",
+      "line": "Chilling Armor: +10 Seconds and +9% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Chilling Armor"
+      ],
+      "parsedPercent": 9,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "line": "Ice Bolt: +5% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Ice Bolt"
+      ],
+      "parsedPercent": 5,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "line": "Ice Blast: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "line": "Blizzard: +3% Freeze Length",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "line": "Frozen Orb: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r5c1",
+      "skillName": "Blizzard",
+      "line": "Ice Bolt: +5% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Ice Bolt"
+      ],
+      "parsedPercent": 5,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r5c1",
+      "skillName": "Blizzard",
+      "line": "Ice Blast: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r5c1",
+      "skillName": "Blizzard",
+      "line": "Glacial Spike: +5% Cold Damage",
+      "kind": "unparsed-damage-or-hybrid",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r5c3",
+      "skillName": "Chilling Armor",
+      "line": "Frozen Armor: +10 Seconds and +7% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Frozen Armor"
+      ],
+      "parsedPercent": 7,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r5c3",
+      "skillName": "Chilling Armor",
+      "line": "Shiver Armor: +10 Seconds and +7% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Shiver Armor"
+      ],
+      "parsedPercent": 7,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r6c1",
+      "skillName": "Frozen Orb",
+      "line": "Ice Bolt: +2% Cold Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Ice Bolt"
+      ],
+      "parsedPercent": 2,
+      "damageType": "cold"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r6c2",
+      "skillName": "Cold Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r1c2",
+      "skillName": "Charged Bolt",
+      "line": "Lightning: +6% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Lightning"
+      ],
+      "parsedPercent": 6,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r2c1",
+      "skillName": "Static Field",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r2c3",
+      "skillName": "Telekinesis",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c1",
+      "skillName": "Nova",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c2",
+      "skillName": "Lightning",
+      "line": "Charged Bolt: +8% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Bolt"
+      ],
+      "parsedPercent": 8,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c2",
+      "skillName": "Lightning",
+      "line": "Nova: +8%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c2",
+      "skillName": "Lightning",
+      "line": "Chain Lightning: +8%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c2",
+      "skillName": "Chain Lightning",
+      "line": "Charged Bolt: +4% Lightning Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Charged Bolt"
+      ],
+      "parsedPercent": 4,
+      "damageType": "lightning"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c2",
+      "skillName": "Chain Lightning",
+      "line": "Nova: +4%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c2",
+      "skillName": "Chain Lightning",
+      "line": "Lightning: +4%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c3",
+      "skillName": "Teleport",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r5c1",
+      "skillName": "Thunderstorm",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r5c3",
+      "skillName": "Energy Shield",
+      "line": "Telekinesis",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r6c2",
+      "skillName": "Lightning Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Bolt",
+      "line": "Fire Ball: +16% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Ball"
+      ],
+      "parsedPercent": 16,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Bolt",
+      "line": "Meteor: +16% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Meteor"
+      ],
+      "parsedPercent": 16,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r1c3",
+      "skillName": "Warmth",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r2c1",
+      "skillName": "Inferno",
+      "line": "Warmth: +13% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Warmth"
+      ],
+      "parsedPercent": 13,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r3c1",
+      "skillName": "Blaze",
+      "line": "Warmth: +4% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Warmth"
+      ],
+      "parsedPercent": 4,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r3c1",
+      "skillName": "Blaze",
+      "line": "Fire Wall: +1% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Wall"
+      ],
+      "parsedPercent": 1,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r3c2",
+      "skillName": "Fire Ball",
+      "line": "Fire Bolt: +14% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Bolt"
+      ],
+      "parsedPercent": 14,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r3c2",
+      "skillName": "Fire Ball",
+      "line": "Meteor: +14% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Meteor"
+      ],
+      "parsedPercent": 14,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r4c1",
+      "skillName": "Fire Wall",
+      "line": "Warmth: +4% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Warmth"
+      ],
+      "parsedPercent": 4,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r4c1",
+      "skillName": "Fire Wall",
+      "line": "Inferno: +1% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Inferno"
+      ],
+      "parsedPercent": 1,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r4c3",
+      "skillName": "Enchant",
+      "line": "Warmth: +9% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Warmth"
+      ],
+      "parsedPercent": 9,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r5c2",
+      "skillName": "Meteor",
+      "line": "Fire Bolt: +5% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Bolt"
+      ],
+      "parsedPercent": 5,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r5c2",
+      "skillName": "Meteor",
+      "line": "Fire Ball: +5%",
+      "kind": "non-damage-percent",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r5c2",
+      "skillName": "Meteor",
+      "line": "Inferno: +3% Average Fire Damage per Second per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Inferno"
+      ],
+      "parsedPercent": 3,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r6c2",
+      "skillName": "Fire Mastery",
+      "line": "none",
+      "kind": "non-numeric-or-effect",
+      "parsedSourceNames": [],
+      "parsedPercent": null,
+      "damageType": null
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r6c3",
+      "skillName": "Hydra",
+      "line": "Fire Bolt: +3% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Bolt"
+      ],
+      "parsedPercent": 3,
+      "damageType": "fire"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r6c3",
+      "skillName": "Hydra",
+      "line": "Fire Ball: +3% Fire Damage per Level",
+      "kind": "damage-per-level",
+      "parsedSourceNames": [
+        "Fire Ball"
+      ],
+      "parsedPercent": 3,
+      "damageType": "fire"
+    }
+  ]
+}

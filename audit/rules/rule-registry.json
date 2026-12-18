@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "projectVersion": "2.19",
+  "ruleSets": [
+    {
+      "id": "DF-2.19-CURRENT",
+      "label": "Dragonfall 2.19 当前实现规则",
+      "authority": "source-code-observed",
+      "purpose": "仅用于重现当前游戏行为和差分，不代表规则正确。",
+      "modules": [
+        "dragonfallResources",
+        "dragonfallDamage",
+        "dragonfallArmor",
+        "dragonfallDisplayedResist",
+        "dragonfallEffectiveResist",
+        "dragonfallChanceToHit",
+        "dragonfallIncomingDamage",
+        "dragonfallAttackInterval",
+        "dragonfallSkillLevels",
+        "dragonfallSkillDamageSynergies"
+      ]
+    },
+    {
+      "id": "D2-LOD-REFERENCE",
+      "label": "Diablo II Lord of Destruction 参考规则",
+      "authority": "external-reference",
+      "purpose": "仅在有可核查来源时启用；D2R/LoD 版本差异、技能例外和逐帧机制需单独登记。",
+      "modules": [
+        "d2ChanceToHit",
+        "d2BlockChance",
+        "d2EffectiveResistance",
+        "d2PhysicalWeaponDamage",
+        "d2ReducedRequirement",
+        "d2CombinedCriticalChance",
+        "d2CrushingBlowDamage"
+      ]
+    },
+    {
+      "id": "DF-CUSTOM-PENDING",
+      "label": "Dragonfall 自定义规则待确认",
+      "authority": "design-decision-required",
+      "purpose": "对无法证明为原版机制的当前设计，不得自动改成 D2 规则。"
+    }
+  ],
+  "roundingPolicy": "仅按来源或游戏代码明确指定的阶段取整；未明确时保留浮点中间值并将精度标记为待核实。",
+  "unknownPolicy": "来源不明确、公式不完整或版本存在差异时标记待核实，不得生成虚假的预期值。"
+}

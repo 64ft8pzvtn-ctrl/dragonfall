@@ -1,0 +1,912 @@
+{
+  "projectVersion": "2.19",
+  "baseDamage": 100,
+  "generatedAt": "2026-12-18T09:48:25.725Z",
+  "skillsProbed": 210,
+  "comparableRanges": 53,
+  "mismatchCandidates": 40,
+  "comparisons": [
+    {
+      "classId": "amazon",
+      "skillId": "pt1r2c3",
+      "skillName": "Poison Javelin",
+      "displayType": "poison",
+      "displayMin": 32,
+      "displayMax": 48,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 5.266,
+      "ratioLow": 7.899,
+      "mismatch": true,
+      "statText": "Poison Damage: 32 - 48<br>Over 8 Seconds<br>Mana Cost: 4"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r3c3",
+      "skillName": "Lightning Bolt",
+      "displayType": "lightning",
+      "displayMin": 1,
+      "displayMax": 40,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 6.319,
+      "ratioLow": 252.78,
+      "mismatch": true,
+      "statText": "Lightning Damage: 1 - 40<br>Mana Cost: 6"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r4c3",
+      "skillName": "Plague Javelin",
+      "displayType": "poison",
+      "displayMin": 10,
+      "displayMax": 16,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 15.799,
+      "ratioLow": 25.278,
+      "mismatch": true,
+      "statText": "Attack: +30%<br>Poison Damage: 10 - 16<br>Over 3 Seconds<br>Mana Cost: 7"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt1r6c3",
+      "skillName": "Lightning Fury",
+      "displayType": "lightning",
+      "displayMin": 1,
+      "displayMax": 40,
+      "actualMin": 179.2973,
+      "actualMax": 179.2973,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 4.482,
+      "ratioLow": 179.297,
+      "mismatch": true,
+      "statText": "Releases 2 Bolts<br>Lightning Damage: 1 - 40<br>Mana Cost: 10"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r1c3",
+      "skillName": "Fire Arrow",
+      "displayType": "fire",
+      "displayMin": 1,
+      "displayMax": 4,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 63.195,
+      "ratioLow": 252.78,
+      "mismatch": true,
+      "statText": "Converts 3% Physical Damage to Elemental Damage<br>Attack: +10%<br>Fire Damage: 1 - 4<br>Mana Cost: 23"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r2c1",
+      "skillName": "Cold Arrow",
+      "displayType": "cold",
+      "displayMin": 6,
+      "displayMax": 8,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 31.597,
+      "ratioLow": 42.13,
+      "mismatch": true,
+      "statText": "Converts 3% Physical Damage to Elemental Damage<br>Attack: +10%<br>Cold Damage: 6 - 8<br>Cold Length: 4 Seconds<br>Mana Cost: 27"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r3c3",
+      "skillName": "Exploding Arrow",
+      "displayType": "fire",
+      "displayMin": 2,
+      "displayMax": 6,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 42.13,
+      "ratioLow": 126.39,
+      "mismatch": true,
+      "statText": "Attack: +20%<br>Fire Damage: 2 - 6<br>Mana Cost: 5"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r4c1",
+      "skillName": "Ice Arrow",
+      "displayType": "cold",
+      "displayMin": 6,
+      "displayMax": 10,
+      "actualMin": 220.4475,
+      "actualMax": 220.4475,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 22.045,
+      "ratioLow": 36.741,
+      "mismatch": true,
+      "statText": "Attack: +20%<br>Cold Damage: 6 - 10<br>Freezes for 2 Seconds<br>Mana Cost: 4"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r5c3",
+      "skillName": "Immolation Arrow",
+      "displayType": "generic",
+      "displayMin": 10,
+      "displayMax": 20,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 12.639,
+      "ratioLow": 25.278,
+      "mismatch": true,
+      "statText": "Attack: +30%<br>Fire Explosion Damage: 10 - 20<br>Fire Duration: 3 Seconds<br>Mana Cost: 6"
+    },
+    {
+      "classId": "amazon",
+      "skillId": "pt3r6c1",
+      "skillName": "Freezing Arrow",
+      "displayType": "cold",
+      "displayMin": 40,
+      "displayMax": 50,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 5.056,
+      "ratioLow": 6.319,
+      "mismatch": true,
+      "statText": "Attack: +40%<br>Cold Damage: 40 - 50<br>Freezes for 2 Seconds<br>Mana Cost: 9"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r2c1",
+      "skillName": "Fists of Fire",
+      "displayType": "fire",
+      "displayMin": 11,
+      "displayMax": 15,
+      "actualMin": 176.358,
+      "actualMax": 176.358,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 11.757,
+      "ratioLow": 16.033,
+      "mismatch": true,
+      "statText": "Charge 1 - Fire Damage: 11-15<br>Charge 2 - Fire Damage Radius: 2.6 Yards<br>Charge 3 - Average Fire Damage: 2-3 Per second<br>Attack: +15%<br>Mana Cost: 2"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r2c1",
+      "skillName": "Fists of Fire",
+      "displayType": "fire",
+      "displayMin": 2,
+      "displayMax": 3,
+      "actualMin": 176.358,
+      "actualMax": 176.358,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 58.786,
+      "ratioLow": 88.179,
+      "mismatch": true,
+      "statText": "Charge 1 - Fire Damage: 11-15<br>Charge 2 - Fire Damage Radius: 2.6 Yards<br>Charge 3 - Average Fire Damage: 2-3 Per second<br>Attack: +15%<br>Mana Cost: 2"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r4c1",
+      "skillName": "Claws of Thunder",
+      "displayType": "lightning",
+      "displayMin": 1,
+      "displayMax": 100,
+      "actualMin": 227.7957,
+      "actualMax": 227.7957,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 2.278,
+      "ratioLow": 227.796,
+      "mismatch": true,
+      "statText": "Charge 1 - Lightning Damage: 1-100<br>Charge 2 - Nova Damage: 1-45<br>Charge 3 - Charged Bolt Damage: 1-60<br>Attack: +15%<br>Mana Cost: 4"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r4c1",
+      "skillName": "Claws of Thunder",
+      "displayType": "generic",
+      "displayMin": 1,
+      "displayMax": 45,
+      "actualMin": 227.7957,
+      "actualMax": 227.7957,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 5.062,
+      "ratioLow": 227.796,
+      "mismatch": true,
+      "statText": "Charge 1 - Lightning Damage: 1-100<br>Charge 2 - Nova Damage: 1-45<br>Charge 3 - Charged Bolt Damage: 1-60<br>Attack: +15%<br>Mana Cost: 4"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r4c1",
+      "skillName": "Claws of Thunder",
+      "displayType": "generic",
+      "displayMin": 1,
+      "displayMax": 60,
+      "actualMin": 227.7957,
+      "actualMax": 227.7957,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 3.797,
+      "ratioLow": 227.796,
+      "mismatch": true,
+      "statText": "Charge 1 - Lightning Damage: 1-100<br>Charge 2 - Nova Damage: 1-45<br>Charge 3 - Charged Bolt Damage: 1-60<br>Attack: +15%<br>Mana Cost: 4"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r5c1",
+      "skillName": "Blades of Ice",
+      "displayType": "cold",
+      "displayMin": 23,
+      "displayMax": 43,
+      "actualMin": 176.358,
+      "actualMax": 176.358,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 4.101,
+      "ratioLow": 7.668,
+      "mismatch": true,
+      "statText": "Charge 1 - Cold Damage: 23-43<br>Charge 2 - Cold Damage Radius: 4 Yards<br>Charge 3 - Freeze Duration: 4 Seconds<br>Attack: +15%<br>Mana Cost: 3"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r6c2",
+      "skillName": "Phoenix Strike",
+      "displayType": "generic",
+      "displayMin": 30,
+      "displayMax": 50,
+      "actualMin": 227.7957,
+      "actualMax": 227.7957,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 4.556,
+      "ratioLow": 7.593,
+      "mismatch": true,
+      "statText": "Charge 1 - Meteor Damage: 30-50<br>Charge 2 - Chain Lightning Damage: 60-100<br>Charge 3 - Chaos Ice Bolt Damage: 20-36<br>Attack: +15%<br>Mana Cost: 4"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r6c2",
+      "skillName": "Phoenix Strike",
+      "displayType": "lightning",
+      "displayMin": 60,
+      "displayMax": 100,
+      "actualMin": 227.7957,
+      "actualMax": 227.7957,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 2.278,
+      "ratioLow": 3.797,
+      "mismatch": true,
+      "statText": "Charge 1 - Meteor Damage: 30-50<br>Charge 2 - Chain Lightning Damage: 60-100<br>Charge 3 - Chaos Ice Bolt Damage: 20-36<br>Attack: +15%<br>Mana Cost: 4"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt1r6c2",
+      "skillName": "Phoenix Strike",
+      "displayType": "generic",
+      "displayMin": 20,
+      "displayMax": 36,
+      "actualMin": 227.7957,
+      "actualMax": 227.7957,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 6.328,
+      "ratioLow": 11.39,
+      "mismatch": true,
+      "statText": "Charge 1 - Meteor Damage: 30-50<br>Charge 2 - Chain Lightning Damage: 60-100<br>Charge 3 - Chaos Ice Bolt Damage: 20-36<br>Attack: +15%<br>Mana Cost: 4"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r1c3",
+      "skillName": "Psychic Hammer",
+      "displayType": "generic",
+      "displayMin": 6,
+      "displayMax": 12,
+      "actualMin": 176.358,
+      "actualMax": 176.358,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 14.697,
+      "ratioLow": 29.393,
+      "mismatch": true,
+      "statText": "Damage: 6-12<br>Magic Damage: 6-12<br>Mana Cost: 4"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r5c3",
+      "skillName": "Mind Blast",
+      "displayType": "generic",
+      "displayMin": 12,
+      "displayMax": 22,
+      "actualMin": 176.358,
+      "actualMax": 176.358,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 8.016,
+      "ratioLow": 14.697,
+      "mismatch": true,
+      "statText": "Damage: 12-22<br>Stun Length: 2 Seconds<br>Chance to Convert: 19%"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt2r6c1",
+      "skillName": "Venom",
+      "displayType": "poison",
+      "displayMin": 75,
+      "displayMax": 95,
+      "actualMin": 220.4475,
+      "actualMax": 220.4475,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 2.321,
+      "ratioLow": 2.939,
+      "mismatch": true,
+      "statText": "Poison Damage: 75-95<br>Over 0.4 Seconds<br>Duration: 120 Seconds<br>Mana Cost: 12"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Blast",
+      "displayType": "fire",
+      "displayMin": 9,
+      "displayMax": 13,
+      "actualMin": 252.7798,
+      "actualMax": 252.7798,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 19.445,
+      "ratioLow": 28.087,
+      "mismatch": true,
+      "statText": "Fire Damage: 9-13<br>Mana Cost: 23"
+    },
+    {
+      "classId": "assassin",
+      "skillId": "pt3r4c3",
+      "skillName": "Blade Fury",
+      "displayType": "generic",
+      "displayMin": 11,
+      "displayMax": 13,
+      "actualMin": 176.358,
+      "actualMax": 176.358,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 13.566,
+      "ratioLow": 16.033,
+      "mismatch": true,
+      "statText": "Damage: 11-13<br>+3/4 Weapon Damage<br>Mana Cost: 7 Per Blade"
+    },
+    {
+      "classId": "barbarian",
+      "skillId": "pt1r6c1",
+      "skillName": "War Cry",
+      "displayType": "generic",
+      "displayMin": 20,
+      "displayMax": 20,
+      "actualMin": 140.315,
+      "actualMax": 140.315,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 7.016,
+      "ratioLow": 7.016,
+      "mismatch": true,
+      "statText": "Damage: 20-20<br>Stun Length: 1 Seconds<br>Mana Cost: 10"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r1c1",
+      "skillName": "Teeth",
+      "displayType": "magic",
+      "displayMin": 10,
+      "displayMax": 18,
+      "actualMin": 73.15,
+      "actualMax": 73.15,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 4.064,
+      "ratioLow": 7.315,
+      "mismatch": true,
+      "statText": "Teeth: 4<br>Magic Damage: 10-18<br>Mana Cost: 3"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r3c2",
+      "skillName": "Bone Spear",
+      "displayType": "magic",
+      "displayMin": 34,
+      "displayMax": 54,
+      "actualMin": 199.5,
+      "actualMax": 199.5,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 3.694,
+      "ratioLow": 5.868,
+      "mismatch": true,
+      "statText": "Magic Damage: 34-54<br>Mana Cost: 5"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r5c2",
+      "skillName": "Poison Nova",
+      "displayType": "poison",
+      "displayMin": 108,
+      "displayMax": 156,
+      "actualMin": 172.9,
+      "actualMax": 172.9,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 1.108,
+      "ratioLow": 1.601,
+      "mismatch": false,
+      "statText": "Poison Damage: 108-156<br>Duration: 2.15 Seconds<br>Radius: 227<br>Mana Cost: 19"
+    },
+    {
+      "classId": "necromancer",
+      "skillId": "pt2r6c2",
+      "skillName": "Bone Spirit",
+      "displayType": "magic",
+      "displayMin": 53,
+      "displayMax": 79,
+      "actualMin": 266,
+      "actualMax": 266,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 3.367,
+      "ratioLow": 5.019,
+      "mismatch": true,
+      "statText": "Magic Damage: 53-79<br>Seeks a target<br>Mana Cost: 19"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r2c2",
+      "skillName": "Holy Fire",
+      "displayType": "fire",
+      "displayMin": 8,
+      "displayMax": 16,
+      "actualMin": 87.75,
+      "actualMax": 87.75,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 5.484,
+      "ratioLow": 10.969,
+      "mismatch": true,
+      "statText": "Aura Radius: 3.7 Yards<br>Fire Damage: 8-16<br>Synergy Bonus: +0%"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r4c2",
+      "skillName": "Holy Freeze",
+      "displayType": "cold",
+      "displayMin": 8,
+      "displayMax": 16,
+      "actualMin": 87.75,
+      "actualMax": 87.75,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 5.484,
+      "ratioLow": 10.969,
+      "mismatch": true,
+      "statText": "Aura Radius: 3.7 Yards<br>Cold Damage: 8-16<br>Synergy Bonus: +0%"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt2r5c2",
+      "skillName": "Holy Shock",
+      "displayType": "lightning",
+      "displayMin": 8,
+      "displayMax": 16,
+      "actualMin": 87.75,
+      "actualMax": 87.75,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 5.484,
+      "ratioLow": 10.969,
+      "mismatch": true,
+      "statText": "Aura Radius: 3.7 Yards<br>Lightning Damage: 8-16<br>Synergy Bonus: +0%"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r2c2",
+      "skillName": "Holy Bolt",
+      "displayType": "magic",
+      "displayMin": 8,
+      "displayMax": 16,
+      "actualMin": 0,
+      "actualMax": 162,
+      "actualSources": [
+        "hit",
+        "projectile"
+      ],
+      "ratioHigh": 10.125,
+      "ratioLow": 0,
+      "mismatch": true,
+      "statText": "Magic Damage: 8-16<br>Heals: 2-4<br>Mana Cost: 2"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r4c2",
+      "skillName": "Blessed Hammer",
+      "displayType": "magic",
+      "displayMin": 12,
+      "displayMax": 16,
+      "actualMin": 168.75,
+      "actualMax": 168.75,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 10.547,
+      "ratioLow": 14.063,
+      "mismatch": true,
+      "statText": "Magic Damage: 12-16<br>Synergy Bonus: +0%<br>Mana Cost: 5"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r6c2",
+      "skillName": "Fist of the Heavens",
+      "displayType": "holy bolt",
+      "displayMin": 40,
+      "displayMax": 50,
+      "actualMin": 114.75,
+      "actualMax": 114.75,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 2.295,
+      "ratioLow": 2.869,
+      "mismatch": true,
+      "statText": "Holy Bolt Damage: 40-50<br>Lightning Damage: 150-200<br>Mana Cost: 25"
+    },
+    {
+      "classId": "paladin",
+      "skillId": "pt3r6c2",
+      "skillName": "Fist of the Heavens",
+      "displayType": "lightning",
+      "displayMin": 150,
+      "displayMax": 200,
+      "actualMin": 202.5,
+      "actualMax": 202.5,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 1.012,
+      "ratioLow": 1.35,
+      "mismatch": false,
+      "statText": "Holy Bolt Damage: 40-50<br>Lightning Damage: 150-200<br>Mana Cost: 25"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r1c1",
+      "skillName": "Firestorm",
+      "displayType": "fire",
+      "displayMin": 3,
+      "displayMax": 6,
+      "actualMin": 164.4,
+      "actualMax": 164.4,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 27.4,
+      "ratioLow": 54.8,
+      "mismatch": true,
+      "statText": "Average Fire Damage: 3-6 Per Second"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r2c3",
+      "skillName": "Arctic Blast",
+      "displayType": "cold",
+      "displayMin": 8,
+      "displayMax": 15,
+      "actualMin": 116.45,
+      "actualMax": 116.45,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 7.763,
+      "ratioLow": 14.556,
+      "mismatch": true,
+      "statText": "Average Cold Damage: 8-15 Per Second<br>Cold Length: +4 Seconds<br>Mana Cost: 4"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r4c2",
+      "skillName": "Twister",
+      "displayType": "generic",
+      "displayMin": 6,
+      "displayMax": 8,
+      "actualMin": 75.35,
+      "actualMax": 75.35,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 9.419,
+      "ratioLow": 12.558,
+      "mismatch": true,
+      "statText": "Damage: 6-8<br>Stun Length: 0.4 Seconds<br>Mana Cost: 7"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt1r5c2",
+      "skillName": "Tornado",
+      "displayType": "generic",
+      "displayMin": 25,
+      "displayMax": 35,
+      "actualMin": 157.55,
+      "actualMax": 157.55,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 4.501,
+      "ratioLow": 6.302,
+      "mismatch": true,
+      "statText": "Damage: 25-35<br>Mana Cost: 10"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r4c1",
+      "skillName": "Rabies",
+      "displayType": "poison",
+      "displayMin": 6,
+      "displayMax": 14,
+      "actualMin": 198.65,
+      "actualMax": 198.65,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 14.189,
+      "ratioLow": 33.108,
+      "mismatch": true,
+      "statText": "Attack: +50%<br>Poison Damage: 6-14<br>Over 4.0 Seconds<br>Mana Cost: 10"
+    },
+    {
+      "classId": "druid",
+      "skillId": "pt2r5c3",
+      "skillName": "Shockwave",
+      "displayType": "generic",
+      "displayMin": 10,
+      "displayMax": 20,
+      "actualMin": 102.75,
+      "actualMax": 102.75,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 5.138,
+      "ratioLow": 10.275,
+      "mismatch": true,
+      "statText": "Stun Length: 1.6 Seconds<br>Damage: 10-20<br>Mana Cost: 7"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r1c2",
+      "skillName": "Ice Bolt",
+      "displayType": "cold",
+      "displayMin": 139,
+      "displayMax": 237,
+      "actualMin": 188.37,
+      "actualMax": 188.37,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.795,
+      "ratioLow": 1.355,
+      "mismatch": false,
+      "statText": "Cold Damage: 139-237 · Freeze: 1.15s · Mana: 3.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c1",
+      "skillName": "Frost Nova",
+      "displayType": "cold",
+      "displayMin": 139,
+      "displayMax": 237,
+      "actualMin": 159.39,
+      "actualMax": 159.39,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 0.673,
+      "ratioLow": 1.147,
+      "mismatch": false,
+      "statText": "Cold Damage: 139-237 · Freeze: 1.15s · Mana: 3.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r2c2",
+      "skillName": "Ice Blast",
+      "displayType": "cold",
+      "displayMin": 139,
+      "displayMax": 237,
+      "actualMin": 188.37,
+      "actualMax": 188.37,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.795,
+      "ratioLow": 1.355,
+      "mismatch": false,
+      "statText": "Cold Damage: 139-237 · Freeze: 1.15s · Mana: 3.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r4c2",
+      "skillName": "Glacial Spike",
+      "displayType": "cold",
+      "displayMin": 139,
+      "displayMax": 237,
+      "actualMin": 188.37,
+      "actualMax": 188.37,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.795,
+      "ratioLow": 1.355,
+      "mismatch": false,
+      "statText": "Cold Damage: 139-237 · Freeze: 1.15s · Mana: 3.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt1r6c1",
+      "skillName": "Frozen Orb",
+      "displayType": "cold",
+      "displayMin": 136,
+      "displayMax": 231,
+      "actualMin": 195.615,
+      "actualMax": 195.615,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 0.847,
+      "ratioLow": 1.438,
+      "mismatch": false,
+      "statText": "Cold Damage: 136-231 · Freeze: 1.15s · Mana: 3.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r1c2",
+      "skillName": "Charged Bolt",
+      "displayType": "lightning",
+      "displayMin": 142,
+      "displayMax": 255,
+      "actualMin": 94.185,
+      "actualMax": 94.185,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.369,
+      "ratioLow": 0.663,
+      "mismatch": false,
+      "statText": "Lightning Damage: 142-255 · Mana: 4.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r2c3",
+      "skillName": "Telekinesis",
+      "displayType": "lightning",
+      "displayMin": 136,
+      "displayMax": 245,
+      "actualMin": 188.37,
+      "actualMax": 188.37,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.769,
+      "ratioLow": 1.385,
+      "mismatch": false,
+      "statText": "Lightning Damage: 136-245 · Mana: 4.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c1",
+      "skillName": "Nova",
+      "displayType": "lightning",
+      "displayMin": 142,
+      "displayMax": 255,
+      "actualMin": 159.39,
+      "actualMax": 159.39,
+      "actualSources": [
+        "hit"
+      ],
+      "ratioHigh": 0.625,
+      "ratioLow": 1.122,
+      "mismatch": false,
+      "statText": "Lightning Damage: 142-255 · Mana: 4.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r3c2",
+      "skillName": "Lightning",
+      "displayType": "lightning",
+      "displayMin": 142,
+      "displayMax": 255,
+      "actualMin": 188.37,
+      "actualMax": 188.37,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.739,
+      "ratioLow": 1.327,
+      "mismatch": false,
+      "statText": "Lightning Damage: 142-255 · Mana: 4.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt2r4c2",
+      "skillName": "Chain Lightning",
+      "displayType": "lightning",
+      "displayMin": 136,
+      "displayMax": 245,
+      "actualMin": 94.185,
+      "actualMax": 94.185,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.384,
+      "ratioLow": 0.693,
+      "mismatch": false,
+      "statText": "Lightning Damage: 136-245 · Mana: 4.5"
+    },
+    {
+      "classId": "sorceress",
+      "skillId": "pt3r1c2",
+      "skillName": "Fire Bolt",
+      "displayType": "fire",
+      "displayMin": 142,
+      "displayMax": 255,
+      "actualMin": 188.37,
+      "actualMax": 188.37,
+      "actualSources": [
+        "projectile"
+      ],
+      "ratioHigh": 0.739,
+      "ratioLow": 1.327,
+      "mismatch": false,
+      "statText": "Fire Damage: 142-255 · Mana: 4.5"
+    }
+  ]
+}

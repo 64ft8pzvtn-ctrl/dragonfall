@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#11100e"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Dragonfall">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="stylesheet" href="style.css"><title>Dragonfall 2.25 · 龙陨大陆</title>
+</head><body><main id="game-shell"><canvas id="game" aria-label="Dragonfall game"></canvas>
+<div id="brandmark">DRAGONFALL</div><button id="minimap" aria-label="打开当前区域地图"><canvas id="minimap-canvas" width="180" height="180"></canvas><span>当前区域</span></button>
+<div id="location"><b id="mapname">龙陨营地</b><small id="subtitle">远征者最后的安全壁垒</small></div>
+<div id="notice"></div><div id="questtrack"></div><div id="summon-status" aria-live="polite"></div>
+<div id="controls"><div id="stick-area"><div id="stick-base"><div id="stick-knob"></div></div></div><div id="quickslots"><button data-quickslot="0" aria-label="快捷栏1">1</button><button data-quickslot="1" aria-label="快捷栏2">2</button><button data-quickslot="2" aria-label="快捷栏3">3</button><button data-quickslot="3" aria-label="快捷栏4">4</button><button id="attack" aria-label="普攻">⚔</button></div><div class="actions"><button data-skill="0" aria-label="职业技能一">技能1<span class="cd-time"></span></button><button data-skill="1" aria-label="职业技能二">技能2<span class="cd-time"></span></button><button data-skill="2" aria-label="职业技能三">技能3<span class="cd-time"></span></button><button data-skill="3" aria-label="职业技能四">技能4<span class="cd-time"></span></button><button data-skill="4" aria-label="职业技能五">技能5<span class="cd-time"></span></button><button data-skill="5" aria-label="职业技能六">技能6<span class="cd-time"></span></button><button data-skill="6" aria-label="职业技能七">技能7<span class="cd-time"></span></button><button data-skill="7" aria-label="职业技能八">技能8<span class="cd-time"></span></button></div></div>
+<div id="menu"><button id="mapbtn">地图</button><button id="difficultybtn">难度</button><button id="questbtn">任务</button><button id="savebtn">保存</button><button id="bagbtn">背包</button><button id="charbtn">角色</button><button id="skillbtn">技能树</button><button id="stashbtn">仓库</button><button id="interactbtn">交互</button></div>
+<div id="modal" class="visible"><section><div class="crest">✦</div><h1>DRAGONFALL</h1><p>龙陨大陆</p><div class="intro">黑龙的阴影正在吞噬王国。<br>你是最后一批远征者之一。</div><button id="start">进入世界</button><small>建议横屏游玩 · 进度自动保存在本机</small></section></div>
+<div id="toast"></div></main><script src="game.js"></script></body></html>

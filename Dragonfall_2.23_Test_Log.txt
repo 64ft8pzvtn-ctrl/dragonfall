@@ -1,0 +1,688 @@
+
+=== 项目字段、词缀和重复聚合键扫描 ===
+{
+  "playerFieldCount": 197,
+  "unclassifiedPlayerFieldCount": 3,
+  "equipmentStatKeyCount": 142,
+  "unconsumedStatCandidates": 50,
+  "duplicateAggregationKeys": [],
+  "skillCounts": {
+    "AMAZON_SKILL_IDS": 30,
+    "BARBARIAN_IDS": 30,
+    "ASSASSIN_IDS": 30,
+    "NECROMANCER_IDS": 30,
+    "PALADIN_IDS": 30,
+    "DRUID_IDS": 30,
+    "SORCERESS_IDS": 30
+  },
+  "functionCount": 273
+}
+
+=== 210 技能施放探针（player.damage=100） ===
+{
+  "skillCount": 210,
+  "classes": {
+    "amazon": 30,
+    "assassin": 30,
+    "barbarian": 30,
+    "necromancer": 30,
+    "paladin": 30,
+    "druid": 30,
+    "sorceress": 30
+  },
+  "castErrors": 0,
+  "noObservableEffect": 0,
+  "output": "/mnt/data/dragonfall222_work/Dragonfall_2.22/audit/reports/skill-cast-probe.json"
+}
+
+=== 210 技能施放探针（player.damage=0） ===
+{
+  "skillCount": 210,
+  "classes": {
+    "amazon": 30,
+    "assassin": 30,
+    "barbarian": 30,
+    "necromancer": 30,
+    "paladin": 30,
+    "druid": 30,
+    "sorceress": 30
+  },
+  "castErrors": 0,
+  "noObservableEffect": 0,
+  "output": "/mnt/data/dragonfall222_work/Dragonfall_2.22/audit/reports/skill-cast-probe-zero-weapon.json"
+}
+
+=== 技能协同覆盖扫描 ===
+{
+  "skillCount": 210,
+  "skillsWithSynergyText": 107,
+  "lineCount": 331,
+  "recognizedDamageLines": 161,
+  "unparsedDamageLines": 7,
+  "nonDamageLines": 163,
+  "output": "/mnt/data/dragonfall222_work/Dragonfall_2.22/audit/reports/synergy-coverage.json"
+}
+
+=== 技能面板/实战差异扫描（player.damage=100） ===
+{
+  "skillsProbed": 210,
+  "comparableRanges": 53,
+  "mismatchCandidates": 40,
+  "output": "/mnt/data/dragonfall222_work/Dragonfall_2.22/audit/reports/skill-panel-diff.json"
+}
+
+=== 技能面板/实战差异扫描（player.damage=0） ===
+{
+  "skillsProbed": 210,
+  "comparableRanges": 53,
+  "mismatchCandidates": 23,
+  "output": "/mnt/data/dragonfall222_work/Dragonfall_2.22/audit/reports/skill-panel-diff-zero-weapon.json"
+}
+
+=== 独立参考与差分回归测试 ===
+TAP version 13
+# Subtest: all seven profession trees contain 30 unique skills with resolvable prerequisites
+ok 1 - all seven profession trees contain 30 unique skills with resolvable prerequisites
+  ---
+  duration_ms: 30.930997
+  type: 'test'
+  ...
+# Subtest: all green set items have valid slots, names and required levels
+ok 2 - all green set items have valid slots, names and required levels
+  ---
+  duration_ms: 10.500341
+  type: 'test'
+  ...
+# Subtest: runeword definitions have valid rune sequences and slot restrictions
+ok 3 - runeword definitions have valid rune sequences and slot restrictions
+  ---
+  duration_ms: 8.658813
+  type: 'test'
+  ...
+# Subtest: gem definitions provide slot-specific effects for all seven gem families
+ok 4 - gem definitions provide slot-specific effects for all seven gem families
+  ---
+  duration_ms: 9.356292
+  type: 'test'
+  ...
+# Subtest: rune and gem socket effects are slot-sensitive and feed equipment aggregation
+ok 5 - rune and gem socket effects are slot-sensitive and feed equipment aggregation
+  ---
+  duration_ms: 11.804692
+  type: 'test'
+  ...
+# Subtest: runeword detection rejects wrong rune order and unsupported slots
+ok 6 - runeword detection rejects wrong rune order and unsupported slots
+  ---
+  duration_ms: 7.998691
+  type: 'test'
+  ...
+# Subtest: live recalcStats matches independent Dragonfall resource/damage/armor formulas for a clean Barbarian
+ok 7 - live recalcStats matches independent Dragonfall resource/damage/armor formulas for a clean Barbarian
+  ---
+  duration_ms: 30.686489
+  type: 'test'
+  ...
+# Subtest: live recalcStats keeps paladinSkills restricted to Paladin (regression fix)
+ok 8 - live recalcStats keeps paladinSkills restricted to Paladin (regression fix)
+  ---
+  duration_ms: 12.087477
+  type: 'test'
+  ...
+# Subtest: live recalcStats preserves raw overcap resistance before difficulty penalty (regression fix)
+ok 9 - live recalcStats preserves raw overcap resistance before difficulty penalty (regression fix)
+  ---
+  duration_ms: 9.755281
+  type: 'test'
+  ...
+# Subtest: live playerHit adds Critical Strike and Deadly Strike instead of D2 overlap formula
+ok 10 - live playerHit adds Critical Strike and Deadly Strike instead of D2 overlap formula
+  ---
+  duration_ms: 10.079248
+  type: 'test'
+  ...
+# Subtest: live Crushing Blow is calculated after normal damage, not from pre-hit life
+ok 11 - live Crushing Blow is calculated after normal damage, not from pre-hit life
+  ---
+  duration_ms: 12.111332
+  type: 'test'
+  ...
+# Subtest: live Hell resistance penalty is 65, while documented D2 Hell penalty is 100
+ok 12 - live Hell resistance penalty is 65, while documented D2 Hell penalty is 100
+  ---
+  duration_ms: 10.008853
+  type: 'test'
+  ...
+# Subtest: class skill bonuses stay isolated for all seven classes except the known Paladin leak
+ok 13 - class skill bonuses stay isolated for all seven classes except the known Paladin leak
+  ---
+  duration_ms: 71.964176
+  type: 'test'
+  ...
+# Subtest: equipment replacement and removal clear derived stats instead of leaving residue
+ok 14 - equipment replacement and removal clear derived stats instead of leaving residue
+  ---
+  duration_ms: 15.51627
+  type: 'test'
+  ...
+# Subtest: 500 randomized equipment snapshots keep core derived stats finite
+ok 15 - 500 randomized equipment snapshots keep core derived stats finite
+  ---
+  duration_ms: 245.887367
+  type: 'test'
+  ...
+# Subtest: malformed negative equipment stats are clamped to valid resource boundaries (regression fix)
+ok 16 - malformed negative equipment stats are clamped to valid resource boundaries (regression fix)
+  ---
+  duration_ms: 12.205754
+  type: 'test'
+  ...
+# Subtest: a direct blockChance value is used as a flat block probability without D2 shield/dex/level calculation
+ok 17 - a direct blockChance value is used as a flat block probability without D2 shield/dex/level calculation
+  ---
+  duration_ms: 10.641462
+  type: 'test'
+  ...
+# Subtest: requirementsPct now reduces the owning item Strength/Dexterity requirements
+ok 18 - requirementsPct now reduces the owning item Strength/Dexterity requirements
+  ---
+  duration_ms: 12.207857
+  type: 'test'
+  ...
+# Subtest: equipped Strength bonuses can satisfy another slot requirement, but the replaced slot is excluded
+ok 19 - equipped Strength bonuses can satisfy another slot requirement, but the replaced slot is excluded
+  ---
+  duration_ms: 21.967014
+  type: 'test'
+  ...
+# Subtest: live Critical Strike also multiplies pure elemental hit damage
+ok 20 - live Critical Strike also multiplies pure elemental hit damage
+  ---
+  duration_ms: 10.597838
+  type: 'test'
+  ...
+# Subtest: active set bonuses can satisfy another item Strength requirement
+ok 21 - active set bonuses can satisfy another item Strength requirement
+  ---
+  duration_ms: 10.469244
+  type: 'test'
+  ...
+# Subtest: all profession and skill-tree bonuses contribute to the correct skill tree only
+ok 22 - all profession and skill-tree bonuses contribute to the correct skill tree only
+  ---
+  duration_ms: 122.700408
+  type: 'test'
+  ...
+# Subtest: Amazon, Assassin and Barbarian passive ranks include applicable soft skill bonuses
+ok 23 - Amazon, Assassin and Barbarian passive ranks include applicable soft skill bonuses
+  ---
+  duration_ms: 37.072807
+  type: 'test'
+  ...
+# Subtest: Sorceress passive mastery rank refreshes when skill-boosting gear changes
+ok 24 - Sorceress passive mastery rank refreshes when skill-boosting gear changes
+  ---
+  duration_ms: 9.379907
+  type: 'test'
+  ...
+# Subtest: Barbarian class skill bonus is counted once, not twice, in Battle Orders rank
+ok 25 - Barbarian class skill bonus is counted once, not twice, in Battle Orders rank
+  ---
+  duration_ms: 9.551395
+  type: 'test'
+  ...
+# Subtest: skill synergy engine reads hard-point ranks from all seven profession trees
+ok 26 - skill synergy engine reads hard-point ranks from all seven profession trees
+  ---
+  duration_ms: 12.273636
+  type: 'test'
+  ...
+# Subtest: Elemental and compound damage-per-level synergy clauses are parsed without losing their source skill
+ok 27 - Elemental and compound damage-per-level synergy clauses are parsed without losing their source skill
+  ---
+  duration_ms: 19.823363
+  type: 'test'
+  ...
+# Subtest: Fist of the Heavens separates Holy Bolt and Lightning synergy damage components
+ok 28 - Fist of the Heavens separates Holy Bolt and Lightning synergy damage components
+  ---
+  duration_ms: 8.348507
+  type: 'test'
+  ...
+# Subtest: weapon ED and off-weapon ED are applied in separate stages
+ok 29 - weapon ED and off-weapon ED are applied in separate stages
+  ---
+  duration_ms: 8.467245
+  type: 'test'
+  ...
+# Subtest: weapon socket/runeword ED is weapon ED while armor runeword ED is off-weapon ED
+ok 30 - weapon socket/runeword ED is weapon ED while armor runeword ED is off-weapon ED
+  ---
+  duration_ms: 16.896444
+  type: 'test'
+  ...
+# Subtest: Aldur full-set 350% ED is off-weapon and Aldur Rhythm 200% is damage-to-demons
+ok 31 - Aldur full-set 350% ED is off-weapon and Aldur Rhythm 200% is damage-to-demons
+  ---
+  duration_ms: 8.506295
+  type: 'test'
+  ...
+# Subtest: resource and armor boundaries clamp invalid negative gear while preserving zero current resources
+ok 32 - resource and armor boundaries clamp invalid negative gear while preserving zero current resources
+  ---
+  duration_ms: 14.481094
+  type: 'test'
+  ...
+# Subtest: gear aggregation does not double-count duplicated stat keys
+ok 33 - gear aggregation does not double-count duplicated stat keys
+  ---
+  duration_ms: 8.409408
+  type: 'test'
+  ...
+# Subtest: static scanner detects no duplicate equipment aggregation keys
+ok 34 - static scanner detects no duplicate equipment aggregation keys
+  ---
+  duration_ms: 1.760546
+  type: 'test'
+  ...
+# Subtest: live spell-style elemental hits bypass physical attack-rating checks
+ok 35 - live spell-style elemental hits bypass physical attack-rating checks
+  ---
+  duration_ms: 7.939793
+  type: 'test'
+  ...
+# Subtest: D2 hit formula: equal level, equal AR and defense
+ok 36 - D2 hit formula: equal level, equal AR and defense
+  ---
+  duration_ms: 0.783327
+  type: 'test'
+  ...
+# Subtest: D2 hit formula: higher attacker level raises chance to hit
+ok 37 - D2 hit formula: higher attacker level raises chance to hit
+  ---
+  duration_ms: 0.188893
+  type: 'test'
+  ...
+# Subtest: D2 hit formula: AR and defense affect chance in opposite directions
+ok 38 - D2 hit formula: AR and defense affect chance in opposite directions
+  ---
+  duration_ms: 0.09957
+  type: 'test'
+  ...
+# Subtest: D2 hit formula: hard bounds and zero AR are stable
+ok 39 - D2 hit formula: hard bounds and zero AR are stable
+  ---
+  duration_ms: 0.088574
+  type: 'test'
+  ...
+# Subtest: live game uses the level-aware formula for player and monster physical hits
+ok 40 - live game uses the level-aware formula for player and monster physical hits
+  ---
+  duration_ms: 0.747303
+  type: 'test'
+  ...
+# Subtest: monster fallback AR is explicitly documented as Dragonfall custom data
+ok 41 - monster fallback AR is explicitly documented as Dragonfall custom data
+  ---
+  duration_ms: 0.105919
+  type: 'test'
+  ...
+# Subtest: restored UI includes all main navigation and modal interaction styles
+ok 42 - restored UI includes all main navigation and modal interaction styles
+  ---
+  duration_ms: 0.157106
+  type: 'test'
+  ...
+# Subtest: all eight skill buttons and basic attack remain in the HTML
+ok 43 - all eight skill buttons and basic attack remain in the HTML
+  ---
+  duration_ms: 0.218067
+  type: 'test'
+  ...
+# Subtest: Dragonfall resource growth: level, vitality and energy are independent inputs
+ok 44 - Dragonfall resource growth: level, vitality and energy are independent inputs
+  ---
+  duration_ms: 0.892722
+  type: 'test'
+  ...
+# Subtest: Dragonfall vitality and equipment bonuses affect resource caps as coded
+ok 45 - Dragonfall vitality and equipment bonuses affect resource caps as coded
+  ---
+  duration_ms: 0.167982
+  type: 'test'
+  ...
+# Subtest: Dragonfall damage formula floors after applying percentage
+ok 46 - Dragonfall damage formula floors after applying percentage
+  ---
+  duration_ms: 0.136275
+  type: 'test'
+  ...
+# Subtest: Dragonfall armor formula is distinct from D2 hit avoidance
+ok 47 - Dragonfall armor formula is distinct from D2 hit avoidance
+  ---
+  duration_ms: 0.944059
+  type: 'test'
+  ...
+# Subtest: Dragonfall preserves overcap resistance and caps only after difficulty penalty
+ok 48 - Dragonfall preserves overcap resistance and caps only after difficulty penalty
+  ---
+  duration_ms: 0.211618
+  type: 'test'
+  ...
+# Subtest: D2 resistance reference retains overcap before applying penalty
+ok 49 - D2 resistance reference retains overcap before applying penalty
+  ---
+  duration_ms: 0.108914
+  type: 'test'
+  ...
+# Subtest: D2 chance to hit uses AR, defense and relative level with 5-95 caps
+ok 50 - D2 chance to hit uses AR, defense and relative level with 5-95 caps
+  ---
+  duration_ms: 0.175995
+  type: 'test'
+  ...
+# Subtest: D2 block chance depends on shield, class, dexterity and level
+ok 51 - D2 block chance depends on shield, class, dexterity and level
+  ---
+  duration_ms: 0.149735
+  type: 'test'
+  ...
+# Subtest: D2 weapon ED and off-weapon ED apply in separate stages
+ok 52 - D2 weapon ED and off-weapon ED apply in separate stages
+  ---
+  duration_ms: 0.385669
+  type: 'test'
+  ...
+# Subtest: D2 Critical Strike and Deadly Strike combine with diminishing overlap
+ok 53 - D2 Critical Strike and Deadly Strike combine with diminishing overlap
+  ---
+  duration_ms: 0.308283
+  type: 'test'
+  ...
+# Subtest: Dragonfall incoming damage returns a transparent stage breakdown
+ok 54 - Dragonfall incoming damage returns a transparent stage breakdown
+  ---
+  duration_ms: 0.237407
+  type: 'test'
+  ...
+# Subtest: Dragonfall IAS interval follows current cooldown scaling and floor
+ok 55 - Dragonfall IAS interval follows current cooldown scaling and floor
+  ---
+  duration_ms: 0.094382
+  type: 'test'
+  ...
+# Subtest: D2 Crushing Blow is based on pre-hit current life and target/attack type
+ok 56 - D2 Crushing Blow is based on pre-hit current life and target/attack type
+  ---
+  duration_ms: 0.135353
+  type: 'test'
+  ...
+# Subtest: D2 cannot block without a shield
+ok 57 - D2 cannot block without a shield
+  ---
+  duration_ms: 0.071697
+  type: 'test'
+  ...
+# Subtest: D2 requirements reduction applies to the item itself and rounds down
+ok 58 - D2 requirements reduction applies to the item itself and rounds down
+  ---
+  duration_ms: 0.076625
+  type: 'test'
+  ...
+# Subtest: 2.23 saves use version 52 and preserve the existing localStorage key
+ok 59 - 2.23 saves use version 52 and preserve the existing localStorage key
+  ---
+  duration_ms: 27.935525
+  type: 'test'
+  ...
+# Subtest: 2.18 version 47 save remains readable after the 2.23 version bump
+ok 60 - 2.18 version 47 save remains readable after the 2.23 version bump
+  ---
+  duration_ms: 10.861653
+  type: 'test'
+  ...
+# Subtest: 2.19 version 48 save remains readable after the 2.23 version bump
+ok 61 - 2.19 version 48 save remains readable after the 2.23 version bump
+  ---
+  duration_ms: 9.818166
+  type: 'test'
+  ...
+# Subtest: 2.20 version 49 save remains readable after the 2.23 version bump
+ok 62 - 2.20 version 49 save remains readable after the 2.23 version bump
+  ---
+  duration_ms: 9.718867
+  type: 'test'
+  ...
+# Subtest: 2.21 version 50 save remains readable after the 2.23 version bump
+ok 63 - 2.21 version 50 save remains readable after the 2.23 version bump
+  ---
+  duration_ms: 9.047638
+  type: 'test'
+  ...
+# Subtest: 2.22 version 51 save remains readable after the 2.23 version bump
+ok 64 - 2.22 version 51 save remains readable after the 2.23 version bump
+  ---
+  duration_ms: 9.019195
+  type: 'test'
+  ...
+# Subtest: entering an act town automatically activates its waypoint in the current difficulty
+ok 65 - entering an act town automatically activates its waypoint in the current difficulty
+  ---
+  duration_ms: 9.827519
+  type: 'test'
+  ...
+# Subtest: waypoint panel lists the five named act towns in act order
+ok 66 - waypoint panel lists the five named act towns in act order
+  ---
+  duration_ms: 8.441467
+  type: 'test'
+  ...
+# Subtest: Amazon: all 30 skills have valid prerequisite graph
+ok 67 - Amazon: all 30 skills have valid prerequisite graph
+  ---
+  duration_ms: 1.082297
+  type: 'test'
+  ...
+# Subtest: Assassin: all 30 skills have valid prerequisite graph
+ok 68 - Assassin: all 30 skills have valid prerequisite graph
+  ---
+  duration_ms: 0.175985
+  type: 'test'
+  ...
+# Subtest: Barbarian: all 30 skills have valid prerequisite graph
+ok 69 - Barbarian: all 30 skills have valid prerequisite graph
+  ---
+  duration_ms: 0.112389
+  type: 'test'
+  ...
+# Subtest: Necromancer: all 30 skills have valid prerequisite graph
+ok 70 - Necromancer: all 30 skills have valid prerequisite graph
+  ---
+  duration_ms: 0.142113
+  type: 'test'
+  ...
+# Subtest: Paladin: all 30 skills have valid prerequisite graph
+ok 71 - Paladin: all 30 skills have valid prerequisite graph
+  ---
+  duration_ms: 0.115934
+  type: 'test'
+  ...
+# Subtest: Druid: all 30 skills have valid prerequisite graph
+ok 72 - Druid: all 30 skills have valid prerequisite graph
+  ---
+  duration_ms: 0.103105
+  type: 'test'
+  ...
+# Subtest: Sorceress: all 30 skills have valid prerequisite graph
+ok 73 - Sorceress: all 30 skills have valid prerequisite graph
+  ---
+  duration_ms: 0.092139
+  type: 'test'
+  ...
+# Subtest: Druid: Firestorm is available at level 1 with no prerequisite
+ok 74 - Druid: Firestorm is available at level 1 with no prerequisite
+  ---
+  duration_ms: 0.547633
+  type: 'test'
+  ...
+# Subtest: Druid: Molten Boulder requires Firestorm, not the reverse
+ok 75 - Druid: Molten Boulder requires Firestorm, not the reverse
+  ---
+  duration_ms: 0.516316
+  type: 'test'
+  ...
+# Subtest: Druid: Fissure follows Molten Boulder in the unlock chain
+ok 76 - Druid: Fissure follows Molten Boulder in the unlock chain
+  ---
+  duration_ms: 0.376415
+  type: 'test'
+  ...
+# Subtest: Necromancer: Raise Skeleton is level 1; Skeleton Mastery requires Raise Skeleton
+ok 77 - Necromancer: Raise Skeleton is level 1; Skeleton Mastery requires Raise Skeleton
+  ---
+  duration_ms: 0.162595
+  type: 'test'
+  ...
+# Subtest: Necromancer: Revive requires both Raise Skeletal Mage and Iron Golem
+ok 78 - Necromancer: Revive requires both Raise Skeletal Mage and Iron Golem
+  ---
+  duration_ms: 0.154352
+  type: 'test'
+  ...
+# Subtest: Necromancer: Poison Explosion requires Poison Dagger and Corpse Explosion
+ok 79 - Necromancer: Poison Explosion requires Poison Dagger and Corpse Explosion
+  ---
+  duration_ms: 0.087932
+  type: 'test'
+  ...
+# Subtest: Necromancer: Lower Resist requires Life Tap and Decrepify
+ok 80 - Necromancer: Lower Resist requires Life Tap and Decrepify
+  ---
+  duration_ms: 0.08031
+  type: 'test'
+  ...
+# Subtest: Amazon, Sorceress and Paladin prerequisite direction uses a known D2 chain
+ok 81 - Amazon, Sorceress and Paladin prerequisite direction uses a known D2 chain
+  ---
+  duration_ms: 0.158157
+  type: 'test'
+  ...
+# Subtest: Assassin and Barbarian prerequisite direction is correct
+ok 82 - Assassin and Barbarian prerequisite direction is correct
+  ---
+  duration_ms: 0.088413
+  type: 'test'
+  ...
+# Subtest: all seven runtime skill catalogs consume corrected prerequisite arrays
+ok 83 - all seven runtime skill catalogs consume corrected prerequisite arrays
+  ---
+  duration_ms: 1.089467
+  type: 'test'
+  ...
+# Subtest: new character starts in Rogue Encampment and legacy save area is not forcibly overwritten
+ok 84 - new character starts in Rogue Encampment and legacy save area is not forcibly overwritten
+  ---
+  duration_ms: 0.264798
+  type: 'test'
+  ...
+# Subtest: all eight skill keys are in one 4x2 grid; attack shares bottom quickslot row
+ok 85 - all eight skill keys are in one 4x2 grid; attack shares bottom quickslot row
+  ---
+  duration_ms: 0.200832
+  type: 'test'
+  ...
+# Subtest: all nine menu controls are compactly arranged in two rows (4+5) to the right of the minimap
+ok 86 - all nine menu controls are compactly arranged in two rows (4+5) to the right of the minimap
+  ---
+  duration_ms: 0.182524
+  type: 'test'
+  ...
+# Subtest: 2.22 menu has 9 functions arranged as 4 + 5 in two compact rows
+ok 87 - 2.22 menu has 9 functions arranged as 4 + 5 in two compact rows
+  ---
+  duration_ms: 0.948406
+  type: 'test'
+  ...
+# Subtest: summons carry HP, life, spawn order and taunt state; UI exposes current HP and remaining time
+ok 88 - summons carry HP, life, spawn order and taunt state; UI exposes current HP and remaining time
+  ---
+  duration_ms: 1.181295
+  type: 'test'
+  ...
+# Subtest: Necromancer Raise Skeleton summons one per cast and replaces the oldest at its level cap
+ok 89 - Necromancer Raise Skeleton summons one per cast and replaces the oldest at its level cap
+  ---
+  duration_ms: 28.048545
+  type: 'test'
+  ...
+# Subtest: Druid Spirit Wolves are summoned one at a time, capped by rank, and replace the oldest at cap
+ok 90 - Druid Spirit Wolves are summoned one at a time, capped by rank, and replace the oldest at cap
+  ---
+  duration_ms: 10.738159
+  type: 'test'
+  ...
+# Subtest: Sorceress Hydra can maintain six entities; the seventh replaces the oldest at full HP and duration
+ok 91 - Sorceress Hydra can maintain six entities; the seventh replaces the oldest at full HP and duration
+  ---
+  duration_ms: 9.875221
+  type: 'test'
+  ...
+# Subtest: persistent traps replace the oldest matching trap once the per-skill cap is reached
+ok 92 - persistent traps replace the oldest matching trap once the per-skill cap is reached
+  ---
+  duration_ms: 8.706625
+  type: 'test'
+  ...
+# Subtest: long-duration skills reset their expiration timers when recast
+ok 93 - long-duration skills reset their expiration timers when recast
+  ---
+  duration_ms: 8.200204
+  type: 'test'
+  ...
+# Subtest: Assassin Blade Shield has a visible duration and refreshes its timer on recast
+ok 94 - Assassin Blade Shield has a visible duration and refreshes its timer on recast
+  ---
+  duration_ms: 9.565747
+  type: 'test'
+  ...
+# Subtest: Druid Hurricane is a timed persistent effect and recasting restarts its lifetime
+ok 95 - Druid Hurricane is a timed persistent effect and recasting restarts its lifetime
+  ---
+  duration_ms: 10.370847
+  type: 'test'
+  ...
+# Subtest: summon skill panels show level-dependent caps and matching HP/duration data
+ok 96 - summon skill panels show level-dependent caps and matching HP/duration data
+  ---
+  duration_ms: 9.730143
+  type: 'test'
+  ...
+# Subtest: nearby normal enemies and elites are drawn to the nearest living summon; bosses retain their own aggro
+ok 97 - nearby normal enemies and elites are drawn to the nearest living summon; bosses retain their own aggro
+  ---
+  duration_ms: 9.698456
+  type: 'test'
+  ...
+# Subtest: all seven class skill-tree tabs use robust delegated closest() handling
+ok 98 - all seven class skill-tree tabs use robust delegated closest() handling
+  ---
+  duration_ms: 1.965074
+  type: 'test'
+  ...
+# Subtest: waypoint chapters always render their named act town before outdoor waypoints
+ok 99 - waypoint chapters always render their named act town before outdoor waypoints
+  ---
+  duration_ms: 0.940934
+  type: 'test'
+  ...
+1..99
+# tests 99
+# suites 0
+# pass 99
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1546.952864
+
+Dragonfall numeric audit completed successfully. Review unresolved candidates in audit/reports before changing formulas.
